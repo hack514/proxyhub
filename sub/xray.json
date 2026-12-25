@@ -72711,7 +72711,7 @@
       "network": "tcp",
       "security": "none"
     },
-    "tag": "巴西(mibei77.com 米贝节点分享)"
+    "tag": "巴西(mibei77.com 米贝节点分享) (7)"
   },
   {
     "protocol": "vless",
@@ -72723,7 +72723,6 @@
           "users": [
             {
               "encryption": "none",
-              "flow": "xtls-rprx-vision",
               "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
             }
           ]
@@ -72732,13 +72731,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "reality",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "巴西(mibei77.com 米贝节点分享)"
+    "tag": "巴西(mibei77.com 米贝节点分享) (6)"
   },
   {
     "protocol": "vmess",
@@ -72759,13 +72758,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "巴西(mibei77.com 米贝节点分享)"
+    "tag": "巴西(mibei77.com 米贝节点分享) (3)"
   },
   {
     "protocol": "vless",
@@ -72777,7 +72776,6 @@
           "users": [
             {
               "encryption": "none",
-              "flow": "xtls-rprx-vision",
               "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
             }
           ]
@@ -72786,13 +72784,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "reality",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "DE德国(mibei77.com 米贝节点分享)"
+    "tag": "DE德国(mibei77.com 米贝节点分享) (14)"
   },
   {
     "protocol": "vmess",
@@ -72813,13 +72811,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "DE德国(mibei77.com 米贝节点分享)"
+    "tag": "DE德国(mibei77.com 米贝节点分享) (12)"
   },
   {
     "protocol": "vmess",
@@ -72840,28 +72838,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "tls",
-      "tcpSettings": {
-        "header": {
-          "request": {
-            "headers": {
-              "Host": [
-                "xmfhlpy.com"
-              ]
-            },
-            "path": [
-              "/"
-            ]
-          },
-          "type": "http"
-        }
-      },
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "DE德国(mibei77.com 米贝节点分享)"
+    "tag": "DE德国(mibei77.com 米贝节点分享) (9)"
   },
   {
     "protocol": "shadowsocks",
@@ -72879,7 +72862,7 @@
       "network": "tcp",
       "security": "none"
     },
-    "tag": "GB英国(mibei77.com 米贝节点分享)"
+    "tag": "GB英国(mibei77.com 米贝节点分享) (2)"
   },
   {
     "protocol": "vmess",
@@ -72900,28 +72883,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "tls",
-      "tcpSettings": {
-        "header": {
-          "request": {
-            "headers": {
-              "Host": [
-                "xmfhlpy.com"
-              ]
-            },
-            "path": [
-              "/"
-            ]
-          },
-          "type": "http"
-        }
-      },
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "JP日本(mibei77.com 米贝节点分享)"
+    "tag": "JP日本(mibei77.com 米贝节点分享) (7)"
   },
   {
     "protocol": "vless",
@@ -72933,7 +72901,6 @@
           "users": [
             {
               "encryption": "none",
-              "flow": "xtls-rprx-vision",
               "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
             }
           ]
@@ -72942,13 +72909,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "reality",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "JP日本(mibei77.com 米贝节点分享)"
+    "tag": "JP日本(mibei77.com 米贝节点分享) (5)"
   },
   {
     "protocol": "hysteria2",
@@ -72962,40 +72929,10 @@
       ]
     },
     "streamSettings": {
-      "network": "udp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "hy2.kipfel.dev"
-      }
+      "network": "tcp",
+      "security": "none"
     },
-    "tag": "JP日本(mibei77.com 米贝节点分享)"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "195.133.80.217",
-          "port": 9443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "4fa99947-1d0a-4b57-a299-3295f9b4143f"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "pl1.alif-proxy.ru"
-      }
-    },
-    "tag": "PL波兰(mibei77.com 米贝节点分享)"
+    "tag": "JP日本(mibei77.com 米贝节点分享) (4)"
   },
   {
     "protocol": "hysteria2",
@@ -73009,12 +72946,8 @@
       ]
     },
     "streamSettings": {
-      "network": "udp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "hy0.kipfel.dev"
-      }
+      "network": "tcp",
+      "security": "none"
     },
     "tag": "泰国(mibei77.com 米贝节点分享)"
   },
@@ -73028,7 +72961,6 @@
           "users": [
             {
               "encryption": "none",
-              "flow": "xtls-rprx-vision",
               "id": "3736a333-65ab-4d59-a7c8-6f2023b4c930"
             }
           ]
@@ -73037,7 +72969,7 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "reality",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "cli3056.tr2-bk6.wcloud.su"
@@ -73064,19 +72996,15 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "v2ray1.dozapp.xyz"
+        "allowInsecure": false
       },
       "wsSettings": {
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        },
-        "path": "/lMnsZUN4/"
+        "path": "/"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (13)"
   },
   {
     "protocol": "vless",
@@ -73096,19 +73024,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "v1-24z.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "v1-24z.pages.dev"
-        },
-        "path": "/fp=chrome"
+        "path": "/"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (12)"
   },
   {
     "protocol": "vless",
@@ -73128,19 +73053,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "edge-fef90023.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "edge-fef90023.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (10)"
   },
   {
     "protocol": "vless",
@@ -73160,19 +73082,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "edge-fef90023.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "edge-fef90023.pages.dev"
-        },
-        "path": "/fp=firefox"
+        "path": "/"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (9)"
   },
   {
     "protocol": "vless",
@@ -73192,19 +73111,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "wallweb6.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "wallweb6.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (8)"
   },
   {
     "protocol": "vless",
@@ -73224,19 +73140,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "vp17.1145678.xyz"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "vp17.1145678.xyz"
-        },
-        "path": "/class/toolfp=chrome"
+        "path": "/"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (7)"
   },
   {
     "protocol": "vless",
@@ -73256,19 +73169,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "worker3.jegakey970.workers.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "worker3.jegakey970.workers.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (6)"
   },
   {
     "protocol": "vless",
@@ -73288,19 +73198,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "wallweb6.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "wallweb6.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (4)"
   },
   {
     "protocol": "vless",
@@ -73320,13 +73227,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "reality",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "55661dt.nl26.hopnode.icu"
       }
     },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
+    "tag": "NL荷兰(mibei77.com 米贝节点分享) (3)"
   },
   {
     "protocol": "vless",
@@ -73338,7 +73245,6 @@
           "users": [
             {
               "encryption": "none",
-              "flow": "xtls-rprx-vision",
               "id": "d59ebc9b-7dbb-4794-a033-c6688b986d70"
             }
           ]
@@ -73347,7 +73253,7 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "reality",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "www.cloudflare.com"
@@ -73373,19 +73279,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (50)"
   },
   {
     "protocol": "vless",
@@ -73405,19 +73308,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (49)"
   },
   {
     "protocol": "vless",
@@ -73437,19 +73337,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (48)"
   },
   {
     "protocol": "vless",
@@ -73469,19 +73366,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (47)"
   },
   {
     "protocol": "vless",
@@ -73501,19 +73395,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (46)"
   },
   {
     "protocol": "vless",
@@ -73533,19 +73424,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (45)"
   },
   {
     "protocol": "vless",
@@ -73565,19 +73453,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (43)"
   },
   {
     "protocol": "vless",
@@ -73597,19 +73482,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (42)"
   },
   {
     "protocol": "vmess",
@@ -73630,19 +73512,15 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "v2ray1.dozapp.xyz"
+        "allowInsecure": false
       },
       "wsSettings": {
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        },
-        "path": "/lMnsZUN4/"
+        "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (41)"
   },
   {
     "protocol": "vless",
@@ -73662,19 +73540,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "shshjsidi.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "shshjsidi.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (40)"
   },
   {
     "protocol": "vless",
@@ -73694,19 +73569,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "xx.jimobenpao.com"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (39)"
   },
   {
     "protocol": "vless",
@@ -73726,19 +73598,16 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
+      "security": "true",
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "spsudu.pages.dev"
       },
       "wsSettings": {
-        "headers": {
-          "Host": "spsudu.pages.dev"
-        },
         "path": "/"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "US美国(mibei77.com 米贝节点分享) (37)"
   },
   {
     "protocol": "vless",
