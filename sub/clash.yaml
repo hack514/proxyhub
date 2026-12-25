@@ -24736,105 +24736,196 @@ proxies:
     network: tcp
     tls: true
     servername: "pl1.alif-proxy.ru"
-  - name: "🇫🇮 机场推荐:dafei.de 芬兰 03"
-    type: trojan
-    server: 6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir
-    port: 4075
-    uuid: "mI7wiFfe88IJluAcsjrTeA"
+  - name: "🇧🇷 机场推荐:dafei.de 巴西 04"
+    type: hysteria2
+    server: hy1.kipfel.dev
+    port: 33000
+    password: "21a94b87-449a-4542-8537-af5f97599d5b"
+    sni: "hy1.kipfel.dev"
+  - name: "🇧🇷 机场推荐:dafei.de 巴西 03"
+    type: ss
+    server: 151.244.213.27
+    port: 0
+    uuid: "aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    network: tcp
+  - name: "🇧🇷 机场推荐:dafei.de 巴西 01"
+    type: ss
+    server: 151.244.213.9
+    port: 0
+    uuid: "aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+    network: tcp
+  - name: "🇹🇭 机场推荐:dafei.de 泰国 05"
+    type: vless
+    server: 119.59.98.52
+    port: 443
+    uuid: "64f1b1f0-6544-41c0-9ebf-c57997383b63"
+    cipher: "none"
     network: tcp
     tls: true
-    servername: "e2295065d9dfa0c4.valfena.ir"
+    servername: "www.cloudflare.com"
+  - name: "🇫🇮 机场推荐:dafei.de 芬兰 03"
+    type: vless
+    server: 82.41.162.246
+    port: 443
+    uuid: "6ef0be70-f97a-449e-8172-3e7b81b65747"
+    network: grpc
+    tls: true
+    servername: "de09b2g.fi-p2.safetunn.shop"
   - name: "🇫🇮 机场推荐:dafei.de 芬兰 02"
     type: vless
-    server: fi1.relaysurf.icu
-    port: 8443
-    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
-    network: xhttp
-    tls: true
-    servername: "fi1.relaysurf.icu"
-  - name: "🇵🇱 机场推荐:dafei.de 波兰 04"
-    type: vless
-    server: 31.77.56.141
-    port: 8443
-    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
-    network: xhttp
-    tls: true
-    servername: "pl2.relaysurf.icu"
-  - name: "🇵🇱 机场推荐:dafei.de 波兰 03"
-    type: vless
-    server: pl1.relayhub.icu
-    port: 8443
-    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
-    network: xhttp
-    tls: true
-    servername: "pl1.relayhub.icu"
-  - name: "🇸🇪 机场推荐:dafei.de 瑞典 04"
-    type: vless
-    server: vpnosiris-id-3.avngshop.ir
+    server: 2.26.191.54
     port: 443
-    uuid: "3f1382ee-c2a4-5fb3-7632-0bcfa694e581"
-    cipher: "mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI"
-    network: xhttp
+    uuid: "de84ebc1-b565-4036-8bdd-5e6e3612a516"
+    network: tcp
     tls: true
-    servername: "office.net"
-  - name: "🇸🇪 机场推荐:dafei.de 瑞典 03"
+    servername: "nl.duvalio.com"
+  - name: "🇪🇸 机场推荐:dafei.de 西班牙 05"
     type: vless
-    server: vpnosiris-id-1.avngshop.ir
+    server: 5889fet.es18.fenwould.pics
     port: 443
-    uuid: "3f1382ee-c2a4-5fb3-7632-0bcfa694e581"
-    cipher: "mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI"
-    network: xhttp
+    uuid: "1b60a0a8-1e24-491e-9445-038a790721af"
+    cipher: "none"
+    network: tcp
     tls: true
-    servername: "office.net"
+    servername: "5889fet.es18.fenwould.pics"
+  - name: "🇸🇬 机场推荐:dafei.de 新加坡 11"
+    type: vless
+    server: 217.119.143.9
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: tcp
+    tls: true
+    servername: "cloudflare.com"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 28"
+    type: vless
+    server: pannelspeedme.persiansubpannel.ir
+    port: 9443
+    uuid: "691e571c-76b3-47ad-8dc5-12aed4b73b24"
+    cipher: "mlkem768x25519plus.native.0rtt.PClXOiaHYFdjygbr2ZTjqTMU7xtsHsmzMPY_1q7ok0k"
+    network: tcp
+    tls: true
+    servername: "www.amazonaws-china.com"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 27"
+    type: vless
+    server: pannelspeedme.persiansubpannel.ir
+    port: 8443
+    uuid: "691e571c-76b3-47ad-8dc5-12aed4b73b24"
+    cipher: "mlkem768x25519plus.native.0rtt.PClXOiaHYFdjygbr2ZTjqTMU7xtsHsmzMPY_1q7ok0k"
+    network: tcp
+    tls: true
+    servername: "aws.amazon.com"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 26"
+    type: vless
+    server: pannelspeedme.persiansubpannel.ir
+    port: 2087
+    uuid: "691e571c-76b3-47ad-8dc5-12aed4b73b24"
+    cipher: "mlkem768x25519plus.native.0rtt.PClXOiaHYFdjygbr2ZTjqTMU7xtsHsmzMPY_1q7ok0k"
+    network: tcp
+    tls: true
+    servername: "aws.amazon.com"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 25"
+    type: vless
+    server: pannelspeedme.persiansubpannel.ir
+    port: 2083
+    uuid: "691e571c-76b3-47ad-8dc5-12aed4b73b24"
+    cipher: "mlkem768x25519plus.native.0rtt.PClXOiaHYFdjygbr2ZTjqTMU7xtsHsmzMPY_1q7ok0k"
+    network: tcp
+    tls: true
+    servername: "amazonaws-china.com"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 24"
+    type: vless
+    server: pannelspeedme.persiansubpannel.ir
+    port: 2052
+    uuid: "691e571c-76b3-47ad-8dc5-12aed4b73b24"
+    cipher: "mlkem768x25519plus.native.0rtt.PClXOiaHYFdjygbr2ZTjqTMU7xtsHsmzMPY_1q7ok0k"
+    network: tcp
+    tls: true
+    servername: "amazonaws-china.com"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 23"
+    type: vless
+    server: pannelspeedme.persiansubpannel.ir
+    port: 1443
+    uuid: "691e571c-76b3-47ad-8dc5-12aed4b73b24"
+    cipher: "mlkem768x25519plus.native.0rtt.PClXOiaHYFdjygbr2ZTjqTMU7xtsHsmzMPY_1q7ok0k"
+    network: tcp
+    tls: true
+    servername: "www.amazonaws-china.com"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 22"
+    type: vless
+    server: de-tube-02.wl-hub.stre4m.net
+    port: 443
+    uuid: "67289a8d-0af5-40cb-84ba-8574bf65650e"
+    cipher: "none"
+    network: tcp
+    tls: true
+    servername: "mother-earth.fyi"
+  - name: "🇩🇪 机场推荐:dafei.de 德国 21"
+    type: vless
+    server: static1.berluno.ir
+    port: 1155
+    uuid: "53a97695-0459-494f-9473-5050218df2f6"
+    cipher: "none"
+    network: tcp
+    tls: true
+    servername: "tgju.org"
   - name: "🇩🇪 机场推荐:dafei.de 德国 20"
     type: vless
-    server: 45.150.36.56
+    server: rfiwnhkq.easyiran.org
     port: 8443
-    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
+    uuid: "1d6b6a97-a888-4e4e-af7d-13882baee890"
+    cipher: "none"
+    network: ws
+    tls: true
+    servername: "rfiwnhkq.easyiran.org"
+  - name: "🇳🇱 机场推荐:dafei.de 荷兰 27"
+    type: ss
+    server: netherlandemg.zeromusix.top
+    port: 0
+    uuid: "chacha20-ietf-poly1305:I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM"
+    cipher: "chacha20-ietf-poly1305"
+    network: tcp
+  - name: "🇺🇸 机场推荐:dafei.de 美国 90"
+    type: vless
+    server: 140.174.186.5
+    port: 443
+    uuid: "80183e62-bbbf-44bc-bf61-b668f0e4bbb4"
     cipher: "none"
     network: tcp
     tls: true
-    servername: "dzen.ru"
-  - name: "🇩🇪 机场推荐:dafei.de 德国 17"
+    servername: "www.cloudflare.com"
+  - name: "🇺🇸 机场推荐:dafei.de 美国 88"
     type: vless
-    server: de3.relaysurf.icu
-    port: 8443
-    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
-    network: xhttp
-    tls: true
-    servername: "de3.relaysurf.icu"
-  - name: "🇩🇪 机场推荐:dafei.de 德国 16"
-    type: vless
-    server: de1.relaysurf.icu
-    port: 8443
-    uuid: "3a4a4cef-d1b9-4b7e-9f92-038208791fb9"
-    network: xhttp
-    tls: true
-    servername: "de1.relaysurf.icu"
-  - name: "🇩🇪 机场推荐:dafei.de 德国 14"
-    type: vmess
-    server: 151.242.31.105
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    network: tcp
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "🇳🇱 机场推荐:dafei.de 荷兰 28"
-    type: vless
-    server: 150.251.142.38
-    port: 8443
-    uuid: "ca4edf7b-ae98-46c3-8e80-43aa87e10481"
+    server: 108.181.14.35
+    port: 443
+    uuid: "0c537c79-8bf2-450b-a713-6cbe938df91c"
     cipher: "none"
     network: tcp
     tls: true
-    servername: "ligastavok.ru"
-  - name: "🇺🇸 机场推荐:dafei.de 美国 58"
+    servername: "www.cloudflare.com"
+  - name: "🇺🇸 机场推荐:dafei.de 美国 86"
+    type: vless
+    server: 216.227.161.95
+    port: 7443
+    uuid: "218fd696-e3a2-4c33-b397-a5f13a82969e"
+    network: grpc
+    tls: true
+    servername: "media3.abvphelp.cc"
+  - name: "🇺🇸 机场推荐:dafei.de 美国 78"
     type: anytls
-    server: noded10.gykisjdcth.top
-    port: 10022
-    password: "a490467c-f9cc-48a8-a70f-cee03377b971"
-    sni: "noded10.gykisjdcth.top"
+    server: us010.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    sni: "us010.fjolskylduoryggisverndar.com"
+  - name: "🇺🇸 机场推荐:dafei.de 美国 66"
+    type: vless
+    server: 104.17.139.169
+    port: 443
+    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
+    network: ws
+    tls: true
+    servername: "xx.jimobenpao.com"
   - name: "SG VLESS-22 | free-nodes"
     type: vless
     server: 43.163.112.174
@@ -24888,14 +24979,6 @@ proxies:
     cipher: "auto"
     network: ws
     tls: true
-  - name: "US VLESS-04 | free-nodes"
-    type: vless
-    server: 104.17.139.169
-    port: 443
-    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
-    network: ws
-    tls: true
-    servername: "xx.jimobenpao.com"
   - name: "DE VLESS-01 | free-nodes"
     type: vless
     server: c624e4g.de22.hopnode.icu
@@ -28117,25 +28200,35 @@ proxy-groups:
       - "🇮🇹IT意大利"
       - "🇨🇦CA加拿大丨yoyapai.com"
       - "❓未知丨yoyapai.com"
+      - "🇧🇷 机场推荐:dafei.de 巴西 04"
+      - "🇧🇷 机场推荐:dafei.de 巴西 03"
+      - "🇧🇷 机场推荐:dafei.de 巴西 01"
+      - "🇹🇭 机场推荐:dafei.de 泰国 05"
       - "🇫🇮 机场推荐:dafei.de 芬兰 03"
       - "🇫🇮 机场推荐:dafei.de 芬兰 02"
-      - "🇵🇱 机场推荐:dafei.de 波兰 04"
-      - "🇵🇱 机场推荐:dafei.de 波兰 03"
-      - "🇸🇪 机场推荐:dafei.de 瑞典 04"
-      - "🇸🇪 机场推荐:dafei.de 瑞典 03"
+      - "🇪🇸 机场推荐:dafei.de 西班牙 05"
+      - "🇸🇬 机场推荐:dafei.de 新加坡 11"
+      - "🇩🇪 机场推荐:dafei.de 德国 28"
+      - "🇩🇪 机场推荐:dafei.de 德国 27"
+      - "🇩🇪 机场推荐:dafei.de 德国 26"
+      - "🇩🇪 机场推荐:dafei.de 德国 25"
+      - "🇩🇪 机场推荐:dafei.de 德国 24"
+      - "🇩🇪 机场推荐:dafei.de 德国 23"
+      - "🇩🇪 机场推荐:dafei.de 德国 22"
+      - "🇩🇪 机场推荐:dafei.de 德国 21"
       - "🇩🇪 机场推荐:dafei.de 德国 20"
-      - "🇩🇪 机场推荐:dafei.de 德国 17"
-      - "🇩🇪 机场推荐:dafei.de 德国 16"
-      - "🇩🇪 机场推荐:dafei.de 德国 14"
-      - "🇳🇱 机场推荐:dafei.de 荷兰 28"
-      - "🇺🇸 机场推荐:dafei.de 美国 58"
+      - "🇳🇱 机场推荐:dafei.de 荷兰 27"
+      - "🇺🇸 机场推荐:dafei.de 美国 90"
+      - "🇺🇸 机场推荐:dafei.de 美国 88"
+      - "🇺🇸 机场推荐:dafei.de 美国 86"
+      - "🇺🇸 机场推荐:dafei.de 美国 78"
+      - "🇺🇸 机场推荐:dafei.de 美国 66"
       - "SG VLESS-22 | free-nodes"
       - "US VLESS-21 | free-nodes"
       - "HK VLESS-20 | free-nodes"
       - "US VLESS-19 | free-nodes"
       - "US VLESS-18 | free-nodes"
       - "GB VMESS-06 | free-nodes"
-      - "US VLESS-04 | free-nodes"
       - "DE VLESS-01 | free-nodes"
 rules:
   - MATCH,PROXY
