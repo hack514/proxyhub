@@ -38026,6 +38026,27 @@
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "38.86.135.39",
+      "server_port": 52014,
+      "tag": "美国+华盛顿Cogent通信公司",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
       "server": "188.190.23.120",
       "server_port": 443,
       "tag": "未知 VLESS-46 | free-nodes",
@@ -92179,27 +92200,6 @@
       "server": "57.129.76.106",
       "server_port": 52014,
       "tag": "NodeHub | 🇩🇪DE_75|705KB/s",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "38.86.135.39",
-      "server_port": 52014,
-      "tag": "NodeHub | 🇺🇸US_23|1.2MB/s",
       "tls": {
         "enabled": true,
         "reality": {

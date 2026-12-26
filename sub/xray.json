@@ -72355,6 +72355,41 @@
     "settings": {
       "vnext": [
         {
+          "address": "38.86.135.39",
+          "port": 52014,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "random",
+        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+        "serverName": "cloudflare.com",
+        "shortIds": [
+          "d4b7e8c1a9f2b3e5"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "cloudflare.com"
+      }
+    },
+    "tag": "美国+华盛顿Cogent通信公司"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
           "address": "188.190.23.120",
           "port": 443,
           "users": [
@@ -171631,41 +171666,6 @@
       }
     },
     "tag": "NodeHub | 🇩🇪DE_75|705KB/s"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "38.86.135.39",
-          "port": 52014,
-          "users": [
-            {
-              "encryption": "none",
-              "flow": "xtls-rprx-vision",
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "serverName": "cloudflare.com",
-        "shortIds": [
-          "d4b7e8c1a9f2b3e5"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "cloudflare.com"
-      }
-    },
-    "tag": "NodeHub | 🇺🇸US_23|1.2MB/s"
   },
   {
     "protocol": "vless",

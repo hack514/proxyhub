@@ -28847,6 +28847,20 @@ proxies:
         headers:
             Host: xx.jimobenpao.com
         path: /
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: 美国+华盛顿Cogent通信公司
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.86.135.39
+      servername: cloudflare.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - client-fingerprint: firefox
       grpc-opts:
         grpc-service-name: fbc9077ac9ef
@@ -70694,20 +70708,6 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "NodeHub | \U0001F1FA\U0001F1F8US_23|1.2MB/s"
-      port: 52014
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 38.86.135.39
-      servername: cloudflare.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
       name: "NodeHub | \U0001F1EC\U0001F1E7GB_13|590KB/s"
       port: 52014
       reality-opts:
@@ -81475,6 +81475,7 @@ proxy-groups:
         - US美国(mibei77.com 米贝节点分享) (7)
         - US美国(mibei77.com 米贝节点分享) (6)
         - US美国(mibei77.com 米贝节点分享) (5)
+        - 美国+华盛顿Cogent通信公司
         - 未知 VLESS-46 | free-nodes
         - RU VLESS-45 | free-nodes
         - 未知 VLESS-44 | free-nodes
@@ -85603,7 +85604,6 @@ proxy-groups:
         - "NodeHub | \U0001F1F8\U0001F1EASE_6|623KB/s"
         - "NodeHub | \U0001F1E9\U0001F1EADE_76|950KB/s"
         - "NodeHub | \U0001F1E9\U0001F1EADE_75|705KB/s"
-        - "NodeHub | \U0001F1FA\U0001F1F8US_23|1.2MB/s"
         - "NodeHub | \U0001F1EC\U0001F1E7GB_13|590KB/s"
         - "NodeHub | \U0001F1EC\U0001F1E7GB_12|951KB/s"
         - "NodeHub | \U0001F1EB\U0001F1F7FR_23|1.3MB/s"
