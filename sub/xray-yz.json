@@ -866,38 +866,29 @@
     "tag": "德国_黑森州_13"
   },
   {
-    "protocol": "vmess",
+    "protocol": "shadowsocks",
     "settings": {
-      "vnext": [
+      "servers": [
         {
-          "address": "151.244.213.53",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
+          "address": "38.114.120.97",
+          "method": "aes-256-gcm",
+          "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+          "port": 19999
         }
       ]
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
+      "security": "none"
     },
-    "tag": "🇧🇷 机场推荐:dafei.de 巴西 18"
+    "tag": "🇬🇧GB_165|609KB/s|A001-260618 [e906b485d2e6]"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "151.244.213.7",
+          "address": "157.254.25.25",
           "port": 52014,
           "users": [
             {
@@ -925,7 +916,249 @@
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "🇧🇷 机场推荐:dafei.de 巴西 16"
+    "tag": "🇺🇸US_2750|858KB/s|A004-260618 [669338cd8aa9]"
+  },
+  {
+    "protocol": "hysteria2",
+    "settings": {
+      "servers": [
+        {
+          "address": "195.128.101.253",
+          "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+          "port": 2443
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "udp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "ka2.freeguard.org"
+      }
+    },
+    "tag": "🇩🇪DE_123|743KB/s|M003-260806 [23808b835d48]"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.7",
+          "port": 52014,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "chrome",
+        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+        "serverName": "cloudflare.com",
+        "shortIds": [
+          "d4b7e8c1a9f2b3e5"
+        ]
+      },
+      "security": "reality",
+      "tcpSettings": {
+        "header": {
+          "request": {
+            "headers": {
+              "Host": [
+                "cloudflare.com"
+              ]
+            },
+            "path": [
+              "/"
+            ]
+          },
+          "type": "http"
+        }
+      },
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "cloudflare.com"
+      }
+    },
+    "tag": "伊朗(mibei77.com 米贝节点分享)"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "112.121.184.194",
+          "port": 10002,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "3f66a75b-bea0-4ff7-9f3e-292186dea758"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "chrome",
+        "publicKey": "Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE",
+        "serverName": "cloudflare.com",
+        "shortIds": [
+          "9c131dce"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "cloudflare.com"
+      }
+    },
+    "tag": "US美国(mibei77.com 米贝节点分享)"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "199.19.77.70",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "55bd4521-3f45-4749-9855-6f37d0140984"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "firefox",
+        "publicKey": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
+        "serverName": "da1c91t.es2.hopnode.icu",
+        "shortIds": [
+          "495b02e4ce9bacd3"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "da1c91t.es2.hopnode.icu"
+      }
+    },
+    "tag": "US美国(mibei77.com 米贝节点分享) (2)"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "196.196.148.187",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "55bd4521-3f45-4749-9855-6f37d0140984"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "chrome",
+        "publicKey": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
+        "serverName": "33999at.de22.hopnode.icu",
+        "shortIds": [
+          "217d9020b82aa769"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "33999at.de22.hopnode.icu"
+      }
+    },
+    "tag": "US美国(mibei77.com 米贝节点分享) (3)"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "138.16.160.132",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "Fluffy_VPN-IrUwcGXw"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "chrome",
+        "publicKey": "lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY",
+        "serverName": "ya.ru"
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "ya.ru"
+      }
+    },
+    "tag": "RU俄罗斯(mibei77.com 米贝节点分享)"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "109.66.98.63",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "55bd4521-3f45-4749-9855-6f37d0140984"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "firefox",
+        "publicKey": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
+        "serverName": "33999at.de22.hopnode.icu",
+        "shortIds": [
+          "217d9020b82aa769"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "33999at.de22.hopnode.icu"
+      }
+    },
+    "tag": "NL荷兰(mibei77.com 米贝节点分享)"
   },
   {
     "protocol": "vless",
@@ -955,12 +1188,88 @@
         ]
       },
       "security": "reality",
+      "tcpSettings": {
+        "header": {
+          "request": {
+            "headers": {
+              "Host": [
+                "cloudflare.com"
+              ]
+            },
+            "path": [
+              "/"
+            ]
+          },
+          "type": "http"
+        }
+      },
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "🇧🇷 机场推荐:dafei.de 巴西 08"
+    "tag": "BR巴西(mibei77.com 米贝节点分享)"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "45.88.183.55",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "firefox",
+        "publicKey": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+        "serverName": "bdc5a0t.lt3.h1clayd.click",
+        "shortIds": [
+          "0b7a02ad3ef5b4e3"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "bdc5a0t.lt3.h1clayd.click"
+      }
+    },
+    "tag": "US美国(mibei77.com 米贝节点分享) (4)"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.53",
+          "port": 1270,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "xmfhlpy.com"
+      }
+    },
+    "tag": "🇧🇷 机场推荐:dafei.de 巴西 18"
   },
   {
     "protocol": "vmess",
@@ -1060,16 +1369,17 @@
     "tag": "🇸🇪 机场推荐:dafei.de 瑞典 02"
   },
   {
-    "protocol": "vless",
+    "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "112.121.184.194",
-          "port": 10002,
+          "address": "38.114.120.110",
+          "port": 1270,
           "users": [
             {
-              "encryption": "none",
-              "id": "3f66a75b-bea0-4ff7-9f3e-292186dea758"
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
             }
           ]
         }
@@ -1077,222 +1387,13 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE",
-        "serverName": "cloudflare.com",
-        "shortIds": [
-          "9c131dce"
-        ]
-      },
-      "security": "reality",
+      "security": "tls",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "cloudflare.com"
+        "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "US美国(mibei77.com 米贝节点分享) (28)"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "199.19.77.70",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "55bd4521-3f45-4749-9855-6f37d0140984"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "firefox",
-        "publicKey": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
-        "serverName": "da1c91t.es2.hopnode.icu",
-        "shortIds": [
-          "495b02e4ce9bacd3"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "da1c91t.es2.hopnode.icu"
-      }
-    },
-    "tag": "US美国(mibei77.com 米贝节点分享) (26)"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "196.196.148.187",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "55bd4521-3f45-4749-9855-6f37d0140984"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
-        "serverName": "33999at.de22.hopnode.icu",
-        "shortIds": [
-          "217d9020b82aa769"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "33999at.de22.hopnode.icu"
-      }
-    },
-    "tag": "US美国(mibei77.com 米贝节点分享) (15)"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "138.16.160.132",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "Fluffy_VPN-IrUwcGXw"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY",
-        "serverName": "ya.ru"
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "ya.ru"
-      }
-    },
-    "tag": "RU俄罗斯(mibei77.com 米贝节点分享) (9)"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "109.66.98.63",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "55bd4521-3f45-4749-9855-6f37d0140984"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "firefox",
-        "publicKey": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
-        "serverName": "33999at.de22.hopnode.icu",
-        "shortIds": [
-          "217d9020b82aa769"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "33999at.de22.hopnode.icu"
-      }
-    },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享) (2)"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "45.88.183.55",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "firefox",
-        "publicKey": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-        "serverName": "bdc5a0t.lt3.h1clayd.click",
-        "shortIds": [
-          "0b7a02ad3ef5b4e3"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "bdc5a0t.lt3.h1clayd.click"
-      }
-    },
-    "tag": "US美国(mibei77.com 米贝节点分享) (4)"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "157.254.25.25",
-          "port": 52014,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "random",
-        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "serverName": "cloudflare.com",
-        "shortIds": [
-          "d4b7e8c1a9f2b3e5"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "cloudflare.com"
-      }
-    },
-    "tag": "US美国(mibei77.com 米贝节点分享)"
+    "tag": "🇬🇧GB_69|549KB/s|M003-260806"
   },
   {
     "protocol": "vless",
