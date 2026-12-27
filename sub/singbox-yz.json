@@ -1,25 +1,17 @@
 {
   "outbounds": [
     {
-      "flow": "xtls-rprx-vision",
-      "server": "6eceedt.tr2.safetunn.shop",
-      "server_port": 443,
-      "tag": "🇹🇷 土耳其 | TUR",
+      "alter_id": 0,
+      "security": "auto",
+      "server": "151.242.20.26",
+      "server_port": 1270,
+      "tag": "🇲🇽 墨西哥 | MEX",
       "tls": {
         "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
-        },
-        "server_name": "6eceedt.tr2.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "insecure": false
       },
-      "type": "vless",
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989"
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "alter_id": 0,
@@ -37,8 +29,8 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "64.204.147.69",
-      "server_port": 11371,
+      "server": "82.153.62.44",
+      "server_port": 1270,
       "tag": "🇩🇪 德国 | DEU",
       "tls": {
         "enabled": true,
@@ -50,9 +42,43 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "151.244.213.33",
-      "server_port": 11371,
+      "server": "64.204.147.89",
+      "server_port": 1270,
+      "tag": "🇩🇪 德国 | DEU (2)",
+      "tls": {
+        "enabled": true,
+        "insecure": false
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "64.204.147.251",
+      "server_port": 1270,
+      "tag": "🇩🇪 德国 | DEU (3)",
+      "tls": {
+        "enabled": true,
+        "insecure": false
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.244.213.36",
+      "server_port": 19999,
       "tag": "🇧🇷 巴西 | BRA",
+      "type": "shadowsocks"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "151.244.213.35",
+      "server_port": 1270,
+      "tag": "🇧🇷 巴西 | BRA (2)",
       "tls": {
         "enabled": true,
         "insecure": false
@@ -62,9 +88,9 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "151.244.213.61",
+      "server": "151.244.213.43",
       "server_port": 52014,
-      "tag": "🇧🇷 巴西 | BRA (2)",
+      "tag": "🇧🇷 巴西 | BRA (3)",
       "tls": {
         "enabled": true,
         "reality": {
@@ -84,19 +110,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "151.244.213.62",
-      "server_port": 1270,
-      "tag": "🇧🇷 巴西 | BRA (3)",
-      "tls": {
-        "enabled": true,
-        "insecure": false
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "151.244.213.42",
       "server_port": 11371,
       "tag": "🇧🇷 巴西 | BRA (4)",
@@ -110,22 +123,9 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "151.242.20.26",
-      "server_port": 1270,
-      "tag": "🇲🇽 墨西哥 | MEX #1",
-      "tls": {
-        "enabled": true,
-        "insecure": false
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "82.153.62.44",
-      "server_port": 1270,
-      "tag": "🇩🇪 德国 | DEU #8",
+      "server": "151.244.213.24",
+      "server_port": 11371,
+      "tag": "🇧🇷 巴西 | BRA (5)",
       "tls": {
         "enabled": true,
         "insecure": false
@@ -138,33 +138,92 @@
       "security": "auto",
       "server": "64.204.147.53",
       "server_port": 1270,
-      "tag": "🇩🇪 德国 | DEU #5",
+      "tag": "🇩🇪 德国 | DEU 4",
       "tls": {
         "enabled": true,
-        "insecure": false
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "64.204.147.251",
-      "server_port": 1270,
-      "tag": "🇩🇪 德国 | DEU #4",
+      "server": "c2a3fcg.de27.hopnode.icu",
+      "server_port": 443,
+      "tag": "🇩🇪 德国 | DEU (4)",
       "tls": {
         "enabled": true,
-        "insecure": false
+        "insecure": false,
+        "server_name": "c2a3fcg.de27.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+      "transport": {
+        "service_name": "7b9452553f64",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    },
+    {
+      "flow": "xtls-rprx-vision-udp443",
+      "server": "151.244.213.52",
+      "server_port": 52014,
+      "tag": "🇧🇷 巴西 | BRA 2",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision-udp443",
+      "server": "151.244.213.25",
+      "server_port": 52014,
+      "tag": "🇧🇷BR_7|1.5MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision-udp443",
+      "server": "151.242.31.25",
+      "server_port": 52014,
+      "tag": "🇩🇪DE_18|1.2MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "151.244.213.53",
+      "server": "64.204.147.161",
       "server_port": 1270,
-      "tag": "🇧🇷 巴西 | BRA #11",
+      "tag": "🇩🇪DE_16|1.2MB/s",
       "tls": {
         "enabled": true,
         "insecure": false
@@ -177,20 +236,7 @@
       "security": "auto",
       "server": "151.244.213.51",
       "server_port": 11371,
-      "tag": "🇦🇪 阿联酋 | ARE #1",
-      "tls": {
-        "enabled": true,
-        "insecure": false
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "64.204.147.161",
-      "server_port": 1270,
-      "tag": "🇩🇪 德国 | DEU 3",
+      "tag": "🇧🇷 巴西 | BRA 5",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -204,7 +250,7 @@
       "security": "auto",
       "server": "151.244.213.60",
       "server_port": 11371,
-      "tag": "🇧🇷 巴西 | BRA 12",
+      "tag": "🇧🇷BR_4|1.8MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -214,77 +260,24 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "flow": "xtls-rprx-vision",
-      "server": "151.244.213.7",
-      "server_port": 52014,
-      "tag": "🇧🇷 巴西 | BRA #8",
+      "alter_id": 0,
+      "security": "auto",
+      "server": "151.244.213.6",
+      "server_port": 11371,
+      "tag": "🇧🇷BR_3|1.1MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
+        "server_name": "xmfhlpy.com"
       },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "151.244.213.52",
-      "server_port": 52014,
-      "tag": "🇧🇷 巴西 | BRA #7",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "151.244.213.25",
-      "server_port": 52014,
-      "tag": "🇧🇷 巴西 | BRA #5",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "64.204.147.90",
-      "server_port": 19999,
-      "tag": "🇩🇪DE_13|2.4MB/s",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "151.244.213.36",
-      "server_port": 19999,
-      "tag": "🇧🇷BR_8|1.9MB/s",
-      "type": "shadowsocks"
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "flow": "xtls-rprx-vision-udp443",
       "server": "164.138.2.35",
       "server_port": 8443,
-      "tag": "🇫🇷FR_4|4.1MB/s",
+      "tag": "🇫🇷FR_2|1.5MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -298,28 +291,11 @@
       "uuid": "5d01aab9-4daf-4d0b-b4b7-467774895419"
     },
     {
-      "flow": "xtls-rprx-vision-udp443",
-      "server": "151.242.31.25",
-      "server_port": 52014,
-      "tag": "🇩🇪DE_12|1.9MB/s",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
       "alter_id": 0,
       "security": "auto",
-      "server": "64.204.147.89",
+      "server": "151.244.213.62",
       "server_port": 1270,
-      "tag": "🇩🇪 德国 | DEU #7",
+      "tag": "🇧🇷 巴西 | BRA 6",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -329,41 +305,35 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "server": "37.120.188.7",
-      "server_port": 443,
-      "tag": "🇩🇪DE_6|2.1MB/s",
-      "transport": {
-        "headers": {
-          "Host": "37.120.188.7"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "64e6830d-b8f2-47bf-9cf2-3145daa7d4ff"
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "64.204.147.90",
+      "server_port": 19999,
+      "tag": "🇩🇪DE_3|2.6MB/s",
+      "type": "shadowsocks"
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "151.244.213.43",
-      "server_port": 52014,
-      "tag": "🇧🇷 巴西 | BRA #6",
+      "server": "6eceedt.tr2.safetunn.shop",
+      "server_port": 443,
+      "tag": "🇹🇷[www.v2nodes.com] vless-TR-1...",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "cloudflare.com",
+        "server_name": "6eceedt.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         }
       },
       "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989"
     },
     {
       "flow": "xtls-rprx-vision",
       "server": "64.204.147.25",
       "server_port": 52014,
-      "tag": "🇩🇪 德国 | DEU #2",
+      "tag": "🇩🇪[www.v2nodes.com] vless-DE-1... #2",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -393,34 +363,46 @@
       "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
     },
     {
-      "server": "130.17.13.115",
+      "flow": "xtls-rprx-vision",
+      "server": "138.16.185.27",
       "server_port": 443,
-      "tag": "德国_黑森州_02",
+      "tag": "俄罗斯联邦_Moscow_01",
       "tls": {
         "enabled": true,
-        "insecure": false,
-        "server_name": "app-base-njw3ky.pages.dev",
+        "reality": {
+          "enabled": true,
+          "public_key": "879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI",
+          "short_id": ""
+        },
+        "server_name": "ya.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
       },
+      "type": "vless",
+      "uuid": "Fluffy_VPN-31IiMnqX"
+    },
+    {
+      "server": "37.120.188.7",
+      "server_port": 443,
+      "tag": "德国_巴伐利亚州_01",
       "transport": {
         "headers": {
-          "Host": "app-base-njw3ky.pages.dev"
+          "Host": "37.120.188.7"
         },
-        "path": "/ws?ip=130.17.13.115:443",
+        "path": "/",
         "type": "ws"
       },
       "type": "vless",
-      "uuid": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+      "uuid": "64e6830d-b8f2-47bf-9cf2-3145daa7d4ff"
     },
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "151.244.213.6",
+      "server": "151.244.213.33",
       "server_port": 11371,
-      "tag": "🇧🇷 机场推荐:dafei.de 巴西 17",
+      "tag": "巴西_圣保罗州_04",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -432,9 +414,9 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "151.244.213.24",
+      "server": "64.204.147.69",
       "server_port": 11371,
-      "tag": "🇧🇷 机场推荐:dafei.de 巴西 15",
+      "tag": "德国_黑森州_13",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -442,6 +424,62 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "151.244.213.53",
+      "server_port": 1270,
+      "tag": "🇧🇷 机场推荐:dafei.de 巴西 18",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "151.244.213.7",
+      "server_port": 52014,
+      "tag": "🇧🇷 机场推荐:dafei.de 巴西 16",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "151.244.213.61",
+      "server_port": 52014,
+      "tag": "🇧🇷 机场推荐:dafei.de 巴西 08",
+      "tls": {
+        "enabled": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "alter_id": 0,
@@ -498,41 +536,6 @@
       },
       "type": "vless",
       "uuid": "12f2c5df-affe-48f1-bd49-614288282dd1"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "138.16.185.27",
-      "server_port": 443,
-      "tag": "🇳🇱 机场推荐:dafei.de 荷兰 23",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI",
-          "short_id": ""
-        },
-        "server_name": "ya.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "Fluffy_VPN-31IiMnqX"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "151.244.213.35",
-      "server_port": 1270,
-      "tag": "伊朗 V2CROSS.COM",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "server": "112.121.184.194",
@@ -618,30 +621,6 @@
       "uuid": "Fluffy_VPN-IrUwcGXw"
     },
     {
-      "server": "c2a3fcg.de27.hopnode.icu",
-      "server_port": 443,
-      "tag": "NL荷兰(mibei77.com 米贝节点分享) (7)",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s",
-          "short_id": "54a479e84023e8c0"
-        },
-        "server_name": "c2a3fcg.de27.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "service_name": "7b9452553f64",
-        "type": "grpc"
-      },
-      "type": "vless",
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "109.66.98.63",
       "server_port": 443,
@@ -704,24 +683,27 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
-      "server": "195.128.101.253",
-      "server_port": 2443,
-      "tag": "🇩🇪DE_123|743KB/s|M003-260806",
+      "server": "130.17.13.115",
+      "server_port": 443,
+      "tag": "停止更新，进群重新获取订阅",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "ka2.freeguard.org"
+        "server_name": "app-base-njw3ky.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
-      "type": "hysteria2"
-    },
-    {
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "38.114.120.97",
-      "server_port": 19999,
-      "tag": "🇬🇧GB_165|609KB/s|A001-260618",
-      "type": "shadowsocks"
+      "transport": {
+        "headers": {
+          "Host": "app-base-njw3ky.pages.dev"
+        },
+        "path": "/ws?ip=130.17.13.115:443",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
     },
     {
       "server": "162.217.114.50",
@@ -2718,20 +2700,6 @@
         "insecure": true
       },
       "type": "http"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "38.114.120.110",
-      "server_port": 1270,
-      "tag": "🇬🇧GB_23|514KB/s|M003-260806 [e020fce2bd50]",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "tag": "direct",

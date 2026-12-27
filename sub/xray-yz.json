@@ -1,16 +1,16 @@
 [
   {
-    "protocol": "vless",
+    "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "6eceedt.tr2.safetunn.shop",
-          "port": 443,
+          "address": "151.242.20.26",
+          "port": 1270,
           "users": [
             {
-              "encryption": "none",
-              "flow": "xtls-rprx-vision",
-              "id": "45e66283-51ea-4184-8104-bef27b73b989"
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
             }
           ]
         }
@@ -18,23 +18,10 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "firefox",
-        "publicKey": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-        "serverName": "6eceedt.tr2.safetunn.shop",
-        "shortIds": [
-          "35743ad235e9b7aa"
-        ]
-      },
-      "security": "reality",
+      "security": "tls",
       "tcpSettings": {
         "header": {
           "request": {
-            "headers": {
-              "Host": [
-                "6eceedt.tr2.safetunn.shop"
-              ]
-            },
             "path": [
               "/"
             ]
@@ -43,11 +30,10 @@
         }
       },
       "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "6eceedt.tr2.safetunn.shop"
+        "allowInsecure": false
       }
     },
-    "tag": "🇹🇷 土耳其 | TUR"
+    "tag": "🇲🇽 墨西哥 | MEX"
   },
   {
     "protocol": "vmess",
@@ -90,8 +76,8 @@
     "settings": {
       "vnext": [
         {
-          "address": "64.204.147.69",
-          "port": 11371,
+          "address": "82.153.62.44",
+          "port": 1270,
           "users": [
             {
               "alterId": 0,
@@ -126,8 +112,8 @@
     "settings": {
       "vnext": [
         {
-          "address": "151.244.213.33",
-          "port": 11371,
+          "address": "64.204.147.89",
+          "port": 1270,
           "users": [
             {
               "alterId": 0,
@@ -155,14 +141,104 @@
         "allowInsecure": false
       }
     },
+    "tag": "🇩🇪 德国 | DEU (2)"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "64.204.147.251",
+          "port": 1270,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tcpSettings": {
+        "header": {
+          "request": {
+            "path": [
+              "/"
+            ]
+          },
+          "type": "http"
+        }
+      },
+      "tlsSettings": {
+        "allowInsecure": false
+      }
+    },
+    "tag": "🇩🇪 德国 | DEU (3)"
+  },
+  {
+    "protocol": "shadowsocks",
+    "settings": {
+      "servers": [
+        {
+          "address": "151.244.213.36",
+          "method": "aes-256-gcm",
+          "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+          "port": 19999
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "none"
+    },
     "tag": "🇧🇷 巴西 | BRA"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.35",
+          "port": 1270,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tcpSettings": {
+        "header": {
+          "request": {
+            "path": [
+              "/"
+            ]
+          },
+          "type": "http"
+        }
+      },
+      "tlsSettings": {
+        "allowInsecure": false
+      }
+    },
+    "tag": "🇧🇷 巴西 | BRA (2)"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "151.244.213.61",
+          "address": "151.244.213.43",
           "port": 52014,
           "users": [
             {
@@ -203,42 +279,6 @@
       "tlsSettings": {
         "allowInsecure": false,
         "serverName": "cloudflare.com"
-      }
-    },
-    "tag": "🇧🇷 巴西 | BRA (2)"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "151.244.213.62",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tcpSettings": {
-        "header": {
-          "request": {
-            "path": [
-              "/"
-            ]
-          },
-          "type": "http"
-        }
-      },
-      "tlsSettings": {
-        "allowInsecure": false
       }
     },
     "tag": "🇧🇷 巴西 | BRA (3)"
@@ -284,8 +324,8 @@
     "settings": {
       "vnext": [
         {
-          "address": "151.242.20.26",
-          "port": 1270,
+          "address": "151.244.213.24",
+          "port": 11371,
           "users": [
             {
               "alterId": 0,
@@ -299,37 +339,21 @@
     "streamSettings": {
       "network": "tcp",
       "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false
-      }
-    },
-    "tag": "🇲🇽 墨西哥 | MEX #1"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "82.153.62.44",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
+      "tcpSettings": {
+        "header": {
+          "request": {
+            "path": [
+              "/"
+            ]
+          },
+          "type": "http"
         }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
+      },
       "tlsSettings": {
         "allowInsecure": false
       }
     },
-    "tag": "🇩🇪 德国 | DEU #8"
+    "tag": "🇧🇷 巴西 | BRA (5)"
   },
   {
     "protocol": "vmess",
@@ -352,169 +376,40 @@
       "network": "tcp",
       "security": "tls",
       "tlsSettings": {
-        "allowInsecure": false
-      }
-    },
-    "tag": "🇩🇪 德国 | DEU #5"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "64.204.147.251",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false
-      }
-    },
-    "tag": "🇩🇪 德国 | DEU #4"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "151.244.213.53",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false
-      }
-    },
-    "tag": "🇧🇷 巴西 | BRA #11"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "151.244.213.51",
-          "port": 11371,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false
-      }
-    },
-    "tag": "🇦🇪 阿联酋 | ARE #1"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "64.204.147.161",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
         "allowInsecure": false,
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "🇩🇪 德国 | DEU 3"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "151.244.213.60",
-          "port": 11371,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
-    },
-    "tag": "🇧🇷 巴西 | BRA 12"
+    "tag": "🇩🇪 德国 | DEU 4"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "151.244.213.7",
-          "port": 52014,
+          "address": "c2a3fcg.de27.hopnode.icu",
+          "port": 443,
           "users": [
             {
               "encryption": "none",
-              "flow": "xtls-rprx-vision",
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+              "id": "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
+      "grpcSettings": {
+        "serviceName": "7b9452553f64"
+      },
+      "network": "grpc",
       "security": "tls",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "cloudflare.com"
+        "serverName": "c2a3fcg.de27.hopnode.icu"
       }
     },
-    "tag": "🇧🇷 巴西 | BRA #8"
+    "tag": "🇩🇪 德国 | DEU (4)"
   },
   {
     "protocol": "vless",
@@ -526,7 +421,7 @@
           "users": [
             {
               "encryption": "none",
-              "flow": "xtls-rprx-vision",
+              "flow": "xtls-rprx-vision-udp443",
               "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
             }
           ]
@@ -541,7 +436,7 @@
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "🇧🇷 巴西 | BRA #7"
+    "tag": "🇧🇷 巴西 | BRA 2"
   },
   {
     "protocol": "vless",
@@ -553,7 +448,7 @@
           "users": [
             {
               "encryption": "none",
-              "flow": "xtls-rprx-vision",
+              "flow": "xtls-rprx-vision-udp443",
               "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
             }
           ]
@@ -568,70 +463,7 @@
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "🇧🇷 巴西 | BRA #5"
-  },
-  {
-    "protocol": "shadowsocks",
-    "settings": {
-      "servers": [
-        {
-          "address": "64.204.147.90",
-          "method": "aes-256-gcm",
-          "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-          "port": 19999
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "none"
-    },
-    "tag": "🇩🇪DE_13|2.4MB/s"
-  },
-  {
-    "protocol": "shadowsocks",
-    "settings": {
-      "servers": [
-        {
-          "address": "151.244.213.36",
-          "method": "aes-256-gcm",
-          "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-          "port": 19999
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "none"
-    },
-    "tag": "🇧🇷BR_8|1.9MB/s"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "164.138.2.35",
-          "port": 8443,
-          "users": [
-            {
-              "encryption": "none",
-              "flow": "xtls-rprx-vision-udp443",
-              "id": "5d01aab9-4daf-4d0b-b4b7-467774895419"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "apple.com"
-      }
-    },
-    "tag": "🇫🇷FR_4|4.1MB/s"
+    "tag": "🇧🇷BR_7|1.5MB/s"
   },
   {
     "protocol": "vless",
@@ -658,14 +490,148 @@
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "🇩🇪DE_12|1.9MB/s"
+    "tag": "🇩🇪DE_18|1.2MB/s"
   },
   {
     "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "64.204.147.89",
+          "address": "64.204.147.161",
+          "port": 1270,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false
+      }
+    },
+    "tag": "🇩🇪DE_16|1.2MB/s"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.51",
+          "port": 11371,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "xmfhlpy.com"
+      }
+    },
+    "tag": "🇧🇷 巴西 | BRA 5"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.60",
+          "port": 11371,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "xmfhlpy.com"
+      }
+    },
+    "tag": "🇧🇷BR_4|1.8MB/s"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.6",
+          "port": 11371,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "xmfhlpy.com"
+      }
+    },
+    "tag": "🇧🇷BR_3|1.1MB/s"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "164.138.2.35",
+          "port": 8443,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision-udp443",
+              "id": "5d01aab9-4daf-4d0b-b4b7-467774895419"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "apple.com"
+      }
+    },
+    "tag": "🇫🇷FR_2|1.5MB/s"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.62",
           "port": 1270,
           "users": [
             {
@@ -685,48 +651,38 @@
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "🇩🇪 德国 | DEU #7"
+    "tag": "🇧🇷 巴西 | BRA 6"
   },
   {
-    "protocol": "vless",
+    "protocol": "shadowsocks",
     "settings": {
-      "vnext": [
+      "servers": [
         {
-          "address": "37.120.188.7",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "64e6830d-b8f2-47bf-9cf2-3145daa7d4ff"
-            }
-          ]
+          "address": "64.204.147.90",
+          "method": "aes-256-gcm",
+          "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+          "port": 19999
         }
       ]
     },
     "streamSettings": {
-      "network": "ws",
-      "security": "none",
-      "wsSettings": {
-        "headers": {
-          "Host": "37.120.188.7"
-        },
-        "path": "/"
-      }
+      "network": "tcp",
+      "security": "none"
     },
-    "tag": "🇩🇪DE_6|2.1MB/s"
+    "tag": "🇩🇪DE_3|2.6MB/s"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "151.244.213.43",
-          "port": 52014,
+          "address": "6eceedt.tr2.safetunn.shop",
+          "port": 443,
           "users": [
             {
               "encryption": "none",
               "flow": "xtls-rprx-vision",
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+              "id": "45e66283-51ea-4184-8104-bef27b73b989"
             }
           ]
         }
@@ -737,10 +693,10 @@
       "security": "tls",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "cloudflare.com"
+        "serverName": "6eceedt.tr2.safetunn.shop"
       }
     },
-    "tag": "🇧🇷 巴西 | BRA #6"
+    "tag": "🇹🇷[www.v2nodes.com] vless-TR-1..."
   },
   {
     "protocol": "vless",
@@ -767,7 +723,7 @@
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "🇩🇪 德国 | DEU #2"
+    "tag": "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
   },
   {
     "protocol": "vless",
@@ -800,12 +756,44 @@
     "settings": {
       "vnext": [
         {
-          "address": "130.17.13.115",
+          "address": "138.16.185.27",
           "port": 443,
           "users": [
             {
               "encryption": "none",
-              "id": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+              "flow": "xtls-rprx-vision",
+              "id": "Fluffy_VPN-31IiMnqX"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "chrome",
+        "publicKey": "879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI",
+        "serverName": "ya.ru"
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "ya.ru"
+      }
+    },
+    "tag": "俄罗斯联邦_Moscow_01"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "37.120.188.7",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "64e6830d-b8f2-47bf-9cf2-3145daa7d4ff"
             }
           ]
         }
@@ -813,29 +801,22 @@
     },
     "streamSettings": {
       "network": "ws",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "serverName": "app-base-njw3ky.pages.dev"
-      },
+      "security": "none",
       "wsSettings": {
         "headers": {
-          "Host": "app-base-njw3ky.pages.dev"
+          "Host": "37.120.188.7"
         },
-        "path": "/ws?ip=130.17.13.115:443"
+        "path": "/"
       }
     },
-    "tag": "德国_黑森州_02"
+    "tag": "德国_巴伐利亚州_01"
   },
   {
     "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "151.244.213.6",
+          "address": "151.244.213.33",
           "port": 11371,
           "users": [
             {
@@ -855,14 +836,14 @@
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "🇧🇷 机场推荐:dafei.de 巴西 17"
+    "tag": "巴西_圣保罗州_04"
   },
   {
     "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "151.244.213.24",
+          "address": "64.204.147.69",
           "port": 11371,
           "users": [
             {
@@ -882,7 +863,104 @@
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "🇧🇷 机场推荐:dafei.de 巴西 15"
+    "tag": "德国_黑森州_13"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.53",
+          "port": 1270,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "xmfhlpy.com"
+      }
+    },
+    "tag": "🇧🇷 机场推荐:dafei.de 巴西 18"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.7",
+          "port": 52014,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "random",
+        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+        "serverName": "cloudflare.com",
+        "shortIds": [
+          "d4b7e8c1a9f2b3e5"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "cloudflare.com"
+      }
+    },
+    "tag": "🇧🇷 机场推荐:dafei.de 巴西 16"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.244.213.61",
+          "port": 52014,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "random",
+        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+        "serverName": "cloudflare.com",
+        "shortIds": [
+          "d4b7e8c1a9f2b3e5"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "cloudflare.com"
+      }
+    },
+    "tag": "🇧🇷 机场推荐:dafei.de 巴西 08"
   },
   {
     "protocol": "vmess",
@@ -980,65 +1058,6 @@
       }
     },
     "tag": "🇸🇪 机场推荐:dafei.de 瑞典 02"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "138.16.185.27",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "flow": "xtls-rprx-vision",
-              "id": "Fluffy_VPN-31IiMnqX"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI",
-        "serverName": "ya.ru"
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "ya.ru"
-      }
-    },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 23"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "151.244.213.35",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
-    },
-    "tag": "伊朗 V2CROSS.COM"
   },
   {
     "protocol": "vless",
@@ -1178,43 +1197,6 @@
     "settings": {
       "vnext": [
         {
-          "address": "c2a3fcg.de27.hopnode.icu",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "grpcSettings": {
-        "serviceName": "7b9452553f64"
-      },
-      "network": "grpc",
-      "realitySettings": {
-        "fingerprint": "firefox",
-        "publicKey": "l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s",
-        "serverName": "c2a3fcg.de27.hopnode.icu",
-        "shortIds": [
-          "54a479e84023e8c0"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "c2a3fcg.de27.hopnode.icu"
-      }
-    },
-    "tag": "NL荷兰(mibei77.com 米贝节点分享) (7)"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
           "address": "109.66.98.63",
           "port": 443,
           "users": [
@@ -1313,43 +1295,39 @@
     "tag": "US美国(mibei77.com 米贝节点分享)"
   },
   {
-    "protocol": "hysteria2",
+    "protocol": "vless",
     "settings": {
-      "servers": [
+      "vnext": [
         {
-          "address": "195.128.101.253",
-          "password": "b652305a-0c63-4527-8cb3-0ea582076124",
-          "port": 2443
+          "address": "130.17.13.115",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+            }
+          ]
         }
       ]
     },
     "streamSettings": {
-      "network": "udp",
+      "network": "ws",
       "security": "tls",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "ka2.freeguard.org"
+        "alpn": [
+          "http/1.1"
+        ],
+        "serverName": "app-base-njw3ky.pages.dev"
+      },
+      "wsSettings": {
+        "headers": {
+          "Host": "app-base-njw3ky.pages.dev"
+        },
+        "path": "/ws?ip=130.17.13.115:443"
       }
     },
-    "tag": "🇩🇪DE_123|743KB/s|M003-260806"
-  },
-  {
-    "protocol": "shadowsocks",
-    "settings": {
-      "servers": [
-        {
-          "address": "38.114.120.97",
-          "method": "aes-256-gcm",
-          "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-          "port": 19999
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "none"
-    },
-    "tag": "🇬🇧GB_165|609KB/s|A001-260618"
+    "tag": "停止更新，进群重新获取订阅"
   },
   {
     "protocol": "http",
@@ -5011,32 +4989,5 @@
       }
     },
     "tag": "CA_speednode_0001"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "38.114.120.110",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
-    },
-    "tag": "🇬🇧GB_23|514KB/s|M003-260806 [e020fce2bd50]"
   }
 ]

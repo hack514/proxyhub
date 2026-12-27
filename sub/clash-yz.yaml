@@ -1,18 +1,14 @@
 proxies:
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1F9\U0001F1F7 土耳其 | TUR"
-      port: 443
-      reality-opts:
-        public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-        short-id: 35743ad235e9b7aa
-      server: 6eceedt.tr2.safetunn.shop
-      servername: 6eceedt.tr2.safetunn.shop
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1F2\U0001F1FD 墨西哥 | MEX"
+      port: 1270
+      server: 151.242.20.26
       skip-cert-verify: false
       tls: true
-      type: vless
+      type: vmess
       udp: true
-      uuid: 45e66283-51ea-4184-8104-bef27b73b989
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
       name: "\U0001F1EE\U0001F1F9 意大利 | ITA"
@@ -26,8 +22,8 @@ proxies:
     - alterId: 0
       cipher: auto
       name: "\U0001F1E9\U0001F1EA 德国 | DEU"
-      port: 11371
-      server: 64.204.147.69
+      port: 1270
+      server: 82.153.62.44
       skip-cert-verify: false
       tls: true
       type: vmess
@@ -35,9 +31,36 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
+      name: "\U0001F1E9\U0001F1EA 德国 | DEU (2)"
+      port: 1270
+      server: 64.204.147.89
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EA 德国 | DEU (3)"
+      port: 1270
+      server: 64.204.147.251
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - cipher: aes-256-gcm
       name: "\U0001F1E7\U0001F1F7 巴西 | BRA"
-      port: 11371
-      server: 151.244.213.33
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 151.244.213.36
+      type: ss
+      udp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E7\U0001F1F7 巴西 | BRA (2)"
+      port: 1270
+      server: 151.244.213.35
       skip-cert-verify: false
       tls: true
       type: vmess
@@ -45,28 +68,18 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7 巴西 | BRA (2)"
+      name: "\U0001F1E7\U0001F1F7 巴西 | BRA (3)"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 151.244.213.61
+      server: 151.244.213.43
       servername: cloudflare.com
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E7\U0001F1F7 巴西 | BRA (3)"
-      port: 1270
-      server: 151.244.213.62
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
       name: "\U0001F1E7\U0001F1F7 巴西 | BRA (4)"
@@ -79,9 +92,9 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F2\U0001F1FD 墨西哥 | MEX #1"
-      port: 1270
-      server: 151.242.20.26
+      name: "\U0001F1E7\U0001F1F7 巴西 | BRA (5)"
+      port: 11371
+      server: 151.244.213.24
       skip-cert-verify: false
       tls: true
       type: vmess
@@ -89,90 +102,31 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EA 德国 | DEU #8"
-      port: 1270
-      server: 82.153.62.44
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EA 德国 | DEU #5"
+      name: "\U0001F1E9\U0001F1EA 德国 | DEU 4"
       port: 1270
       server: 64.204.147.53
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EA 德国 | DEU #4"
-      port: 1270
-      server: 64.204.147.251
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E7\U0001F1F7 巴西 | BRA #11"
-      port: 1270
-      server: 151.244.213.53
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E6\U0001F1EA 阿联酋 | ARE #1"
-      port: 11371
-      server: 151.244.213.51
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EA 德国 | DEU 3"
-      port: 1270
-      server: 64.204.147.161
       servername: xmfhlpy.com
       skip-cert-verify: false
       tls: true
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E7\U0001F1F7 巴西 | BRA 12"
-      port: 11371
-      server: 151.244.213.60
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: random
-      flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7 巴西 | BRA #8"
-      port: 52014
-      server: 151.244.213.7
-      servername: cloudflare.com
+    - client-fingerprint: firefox
+      grpc-opts:
+        grpc-service-name: 7b9452553f64
+      name: "\U0001F1E9\U0001F1EA 德国 | DEU (4)"
+      network: grpc
+      port: 443
+      server: c2a3fcg.de27.hopnode.icu
+      servername: c2a3fcg.de27.hopnode.icu
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
     - client-fingerprint: random
-      flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7 巴西 | BRA #7"
+      flow: xtls-rprx-vision-udp443
+      name: "\U0001F1E7\U0001F1F7 巴西 | BRA 2"
       port: 52014
       server: 151.244.213.52
       servername: cloudflare.com
@@ -182,8 +136,8 @@ proxies:
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - client-fingerprint: random
-      flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7 巴西 | BRA #5"
+      flow: xtls-rprx-vision-udp443
+      name: "\U0001F1E7\U0001F1F7BR_7|1.5MB/s"
       port: 52014
       server: 151.244.213.25
       servername: cloudflare.com
@@ -192,34 +146,9 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_13|2.4MB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 64.204.147.90
-      type: ss
-      udp: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1E7\U0001F1F7BR_8|1.9MB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 151.244.213.36
-      type: ss
-      udp: true
-    - client-fingerprint: edge
-      flow: xtls-rprx-vision-udp443
-      name: "\U0001F1EB\U0001F1F7FR_4|4.1MB/s"
-      port: 8443
-      server: 164.138.2.35
-      servername: apple.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
     - client-fingerprint: random
       flow: xtls-rprx-vision-udp443
-      name: "\U0001F1E9\U0001F1EADE_12|1.9MB/s"
+      name: "\U0001F1E9\U0001F1EADE_18|1.2MB/s"
       port: 52014
       server: 151.242.31.25
       servername: cloudflare.com
@@ -230,40 +159,90 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EA 德国 | DEU #7"
+      name: "\U0001F1E9\U0001F1EADE_16|1.2MB/s"
       port: 1270
-      server: 64.204.147.89
+      server: 64.204.147.161
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E7\U0001F1F7 巴西 | BRA 5"
+      port: 11371
+      server: 151.244.213.51
       servername: xmfhlpy.com
       skip-cert-verify: false
       tls: true
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - name: "\U0001F1E9\U0001F1EADE_6|2.1MB/s"
-      network: ws
-      port: 443
-      server: 37.120.188.7
-      type: vless
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E7\U0001F1F7BR_4|1.8MB/s"
+      port: 11371
+      server: 151.244.213.60
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
       udp: true
-      uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
-      ws-opts:
-        headers:
-            Host: 37.120.188.7
-        path: /
-    - client-fingerprint: random
-      flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7 巴西 | BRA #6"
-      port: 52014
-      server: 151.244.213.43
-      servername: cloudflare.com
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E7\U0001F1F7BR_3|1.1MB/s"
+      port: 11371
+      server: 151.244.213.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: edge
+      flow: xtls-rprx-vision-udp443
+      name: "\U0001F1EB\U0001F1F7FR_2|1.5MB/s"
+      port: 8443
+      server: 164.138.2.35
+      servername: apple.com
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E7\U0001F1F7 巴西 | BRA 6"
+      port: 1270
+      server: 151.244.213.62
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - cipher: aes-256-gcm
+      name: "\U0001F1E9\U0001F1EADE_3|2.6MB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 64.204.147.90
+      type: ss
+      udp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1F9\U0001F1F7[www.v2nodes.com] vless-TR-1..."
+      port: 443
+      server: 6eceedt.tr2.safetunn.shop
+      servername: 6eceedt.tr2.safetunn.shop
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 45e66283-51ea-4184-8104-bef27b73b989
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EA 德国 | DEU #2"
+      name: "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #2"
       port: 52014
       server: 64.204.147.25
       servername: cloudflare.com
@@ -283,25 +262,34 @@ proxies:
       udp: true
       uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
     - client-fingerprint: chrome
-      name: 德国_黑森州_02
-      network: ws
+      flow: xtls-rprx-vision
+      name: 俄罗斯联邦_Moscow_01
       port: 443
-      server: 130.17.13.115
-      servername: app-base-njw3ky.pages.dev
+      reality-opts:
+        public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+      server: 138.16.185.27
+      servername: ya.ru
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+      uuid: Fluffy_VPN-31IiMnqX
+    - name: 德国_巴伐利亚州_01
+      network: ws
+      port: 443
+      server: 37.120.188.7
+      type: vless
+      udp: true
+      uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
       ws-opts:
         headers:
-            Host: app-base-njw3ky.pages.dev
-        path: /ws?ip=130.17.13.115:443
+            Host: 37.120.188.7
+        path: /
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 17"
+      name: 巴西_圣保罗州_04
       port: 11371
-      server: 151.244.213.6
+      server: 151.244.213.33
       servername: xmfhlpy.com
       skip-cert-verify: false
       tls: true
@@ -310,15 +298,54 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 15"
+      name: 德国_黑森州_13
       port: 11371
-      server: 151.244.213.24
+      server: 64.204.147.69
       servername: xmfhlpy.com
       skip-cert-verify: false
       tls: true
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 18"
+      port: 1270
+      server: 151.244.213.53
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 16"
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 151.244.213.7
+      servername: cloudflare.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 08"
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 151.244.213.61
+      servername: cloudflare.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - alterId: 0
       cipher: auto
       name: "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 07"
@@ -358,30 +385,6 @@ proxies:
       type: vless
       udp: true
       uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1 机场推荐:dafei.de 荷兰 23"
-      port: 443
-      reality-opts:
-        public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-      server: 138.16.185.27
-      servername: ya.ru
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: Fluffy_VPN-31IiMnqX
-    - alterId: 0
-      cipher: auto
-      name: 伊朗 V2CROSS.COM
-      port: 1270
-      server: 151.244.213.35
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: chrome
       name: US美国(mibei77.com 米贝节点分享) (28)
       port: 10002
@@ -441,23 +444,6 @@ proxies:
       udp: true
       uuid: Fluffy_VPN-IrUwcGXw
     - client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: 7b9452553f64
-      name: NL荷兰(mibei77.com 米贝节点分享) (7)
-      network: grpc
-      port: 443
-      reality-opts:
-        public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-        short-id: 54a479e84023e8c0
-      server: c2a3fcg.de27.hopnode.icu
-      servername: c2a3fcg.de27.hopnode.icu
-      skip-cert-verify: false
-      sni: c2a3fcg.de27.hopnode.icu
-      tls: true
-      type: vless
-      udp: true
-      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: NL荷兰(mibei77.com 米贝节点分享) (2)
       port: 443
@@ -501,20 +487,21 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: "\U0001F1E9\U0001F1EADE_123|743KB/s|M003-260806"
-      password: b652305a-0c63-4527-8cb3-0ea582076124
-      port: 2443
-      server: 195.128.101.253
+    - client-fingerprint: chrome
+      name: 停止更新，进群重新获取订阅
+      network: ws
+      port: 443
+      server: 130.17.13.115
+      servername: app-base-njw3ky.pages.dev
       skip-cert-verify: false
-      sni: ka2.freeguard.org
-      type: hysteria2
-    - cipher: aes-256-gcm
-      name: "\U0001F1EC\U0001F1E7GB_165|609KB/s|A001-260618"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 38.114.120.97
-      type: ss
+      tls: true
+      type: vless
       udp: true
+      uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+      ws-opts:
+        headers:
+            Host: app-base-njw3ky.pages.dev
+        path: /ws?ip=130.17.13.115:443
     - name: US_speednode_0290
       port: 443
       server: 162.217.114.50
@@ -1962,66 +1949,53 @@ proxies:
       tls: true
       type: http
       udp: true
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1EC\U0001F1E7GB_23|514KB/s|M003-260806 [e020fce2bd50]"
-      port: 1270
-      server: 38.114.120.110
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - name: PROXY
       proxies:
         - DIRECT
-        - "\U0001F1F9\U0001F1F7 土耳其 | TUR"
+        - "\U0001F1F2\U0001F1FD 墨西哥 | MEX"
         - "\U0001F1EE\U0001F1F9 意大利 | ITA"
         - "\U0001F1E9\U0001F1EA 德国 | DEU"
+        - "\U0001F1E9\U0001F1EA 德国 | DEU (2)"
+        - "\U0001F1E9\U0001F1EA 德国 | DEU (3)"
         - "\U0001F1E7\U0001F1F7 巴西 | BRA"
         - "\U0001F1E7\U0001F1F7 巴西 | BRA (2)"
         - "\U0001F1E7\U0001F1F7 巴西 | BRA (3)"
         - "\U0001F1E7\U0001F1F7 巴西 | BRA (4)"
-        - "\U0001F1F2\U0001F1FD 墨西哥 | MEX #1"
-        - "\U0001F1E9\U0001F1EA 德国 | DEU #8"
-        - "\U0001F1E9\U0001F1EA 德国 | DEU #5"
-        - "\U0001F1E9\U0001F1EA 德国 | DEU #4"
-        - "\U0001F1E7\U0001F1F7 巴西 | BRA #11"
-        - "\U0001F1E6\U0001F1EA 阿联酋 | ARE #1"
-        - "\U0001F1E9\U0001F1EA 德国 | DEU 3"
-        - "\U0001F1E7\U0001F1F7 巴西 | BRA 12"
-        - "\U0001F1E7\U0001F1F7 巴西 | BRA #8"
-        - "\U0001F1E7\U0001F1F7 巴西 | BRA #7"
-        - "\U0001F1E7\U0001F1F7 巴西 | BRA #5"
-        - "\U0001F1E9\U0001F1EADE_13|2.4MB/s"
-        - "\U0001F1E7\U0001F1F7BR_8|1.9MB/s"
-        - "\U0001F1EB\U0001F1F7FR_4|4.1MB/s"
-        - "\U0001F1E9\U0001F1EADE_12|1.9MB/s"
-        - "\U0001F1E9\U0001F1EA 德国 | DEU #7"
-        - "\U0001F1E9\U0001F1EADE_6|2.1MB/s"
-        - "\U0001F1E7\U0001F1F7 巴西 | BRA #6"
-        - "\U0001F1E9\U0001F1EA 德国 | DEU #2"
+        - "\U0001F1E7\U0001F1F7 巴西 | BRA (5)"
+        - "\U0001F1E9\U0001F1EA 德国 | DEU 4"
+        - "\U0001F1E9\U0001F1EA 德国 | DEU (4)"
+        - "\U0001F1E7\U0001F1F7 巴西 | BRA 2"
+        - "\U0001F1E7\U0001F1F7BR_7|1.5MB/s"
+        - "\U0001F1E9\U0001F1EADE_18|1.2MB/s"
+        - "\U0001F1E9\U0001F1EADE_16|1.2MB/s"
+        - "\U0001F1E7\U0001F1F7 巴西 | BRA 5"
+        - "\U0001F1E7\U0001F1F7BR_4|1.8MB/s"
+        - "\U0001F1E7\U0001F1F7BR_3|1.1MB/s"
+        - "\U0001F1EB\U0001F1F7FR_2|1.5MB/s"
+        - "\U0001F1E7\U0001F1F7 巴西 | BRA 6"
+        - "\U0001F1E9\U0001F1EADE_3|2.6MB/s"
+        - "\U0001F1F9\U0001F1F7[www.v2nodes.com] vless-TR-1..."
+        - "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #2"
         - "\U0001F1E9\U0001F1EA[www.v2nodes.com] vless-DE-1... #1"
-        - 德国_黑森州_02
-        - "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 17"
-        - "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 15"
+        - 俄罗斯联邦_Moscow_01
+        - 德国_巴伐利亚州_01
+        - 巴西_圣保罗州_04
+        - 德国_黑森州_13
+        - "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 18"
+        - "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 16"
+        - "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 08"
         - "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 07"
         - "\U0001F1F5\U0001F1F1 机场推荐:dafei.de 波兰 02"
         - "\U0001F1F8\U0001F1EA 机场推荐:dafei.de 瑞典 02"
-        - "\U0001F1F3\U0001F1F1 机场推荐:dafei.de 荷兰 23"
-        - 伊朗 V2CROSS.COM
         - US美国(mibei77.com 米贝节点分享) (28)
         - US美国(mibei77.com 米贝节点分享) (26)
         - US美国(mibei77.com 米贝节点分享) (15)
         - RU俄罗斯(mibei77.com 米贝节点分享) (9)
-        - NL荷兰(mibei77.com 米贝节点分享) (7)
         - NL荷兰(mibei77.com 米贝节点分享) (2)
         - US美国(mibei77.com 米贝节点分享) (4)
         - US美国(mibei77.com 米贝节点分享)
-        - "\U0001F1E9\U0001F1EADE_123|743KB/s|M003-260806"
-        - "\U0001F1EC\U0001F1E7GB_165|609KB/s|A001-260618"
+        - 停止更新，进群重新获取订阅
         - US_speednode_0290
         - US_speednode_0287
         - US_speednode_0269
@@ -2208,7 +2182,6 @@ proxy-groups:
         - DE_speednode_0004
         - DE_speednode_0003
         - CA_speednode_0001
-        - "\U0001F1EC\U0001F1E7GB_23|514KB/s|M003-260806 [e020fce2bd50]"
       type: select
 rules:
     - MATCH,PROXY
