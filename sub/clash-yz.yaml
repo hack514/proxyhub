@@ -277,67 +277,6 @@ proxies:
       type: vless
       udp: true
       uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 15"
-      port: 11371
-      server: 151.244.213.24
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1EA 机场推荐:dafei.de 瑞典 02"
-      port: 443
-      reality-opts:
-        public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
-        short-id: e496f788cd4b7402
-      server: 79.108.164.182
-      servername: swe.srv.hiddenmedia.pw
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
-    - name: "\U0001F1E9\U0001F1EA 机场推荐:dafei.de 德国 26"
-      network: ws
-      port: 443
-      server: 37.120.188.7
-      type: vless
-      udp: true
-      uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
-      ws-opts:
-        headers:
-            Host: 37.120.188.7
-        path: /
-    - client-fingerprint: random
-      flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EA 机场推荐:dafei.de 德国 10"
-      port: 52014
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 151.242.31.25
-      servername: cloudflare.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EA 机场推荐:dafei.de 德国 06"
-      port: 11371
-      server: 64.204.147.69
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: firefox
       name: 塞舌尔+V2CROSS.COM
       network: xhttp
@@ -349,6 +288,62 @@ proxies:
       type: vless
       udp: true
       uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+    - client-fingerprint: random
+      flow: xtls-rprx-vision-udp443
+      name: "\U0001F1E9\U0001F1EADE_12|1.5MB/s"
+      port: 52014
+      server: 151.242.31.25
+      servername: cloudflare.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1FA\U0001F1F8 美国 加州"
+      port: 11371
+      server: 64.204.147.69
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1EE\U0001F1F7 伊朗 V2CROSS.COM"
+      port: 11371
+      server: 151.244.213.24
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: "NodeHub | \U0001F1E9\U0001F1EADE_66|1.4MB/s"
+      network: ws
+      port: 443
+      server: 37.120.188.7
+      type: vless
+      udp: true
+      uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+      ws-opts:
+        headers:
+            Host: 37.120.188.7
+        path: /
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "NodeHub | \U0001F1F8\U0001F1EASE_5|586KB/s"
+      port: 443
+      reality-opts:
+        public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
+        short-id: e496f788cd4b7402
+      server: 79.108.164.182
+      servername: swe.srv.hiddenmedia.pw
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
     - name: US_speednode_0290
       port: 443
       server: 162.217.114.50
@@ -1824,12 +1819,12 @@ proxy-groups:
         - NL荷兰(mibei77.com 米贝节点分享)
         - BR巴西(mibei77.com 米贝节点分享)
         - US美国(mibei77.com 米贝节点分享) (4)
-        - "\U0001F1E7\U0001F1F7 机场推荐:dafei.de 巴西 15"
-        - "\U0001F1F8\U0001F1EA 机场推荐:dafei.de 瑞典 02"
-        - "\U0001F1E9\U0001F1EA 机场推荐:dafei.de 德国 26"
-        - "\U0001F1E9\U0001F1EA 机场推荐:dafei.de 德国 10"
-        - "\U0001F1E9\U0001F1EA 机场推荐:dafei.de 德国 06"
         - 塞舌尔+V2CROSS.COM
+        - "\U0001F1E9\U0001F1EADE_12|1.5MB/s"
+        - "\U0001F1FA\U0001F1F8 美国 加州"
+        - "\U0001F1EE\U0001F1F7 伊朗 V2CROSS.COM"
+        - "NodeHub | \U0001F1E9\U0001F1EADE_66|1.4MB/s"
+        - "NodeHub | \U0001F1F8\U0001F1EASE_5|586KB/s"
         - US_speednode_0290
         - US_speednode_0287
         - US_speednode_0269

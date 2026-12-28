@@ -808,6 +808,98 @@
     "tag": "US美国(mibei77.com 米贝节点分享) (4)"
   },
   {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "196.240.7.8",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "bc28780a-98a3-409f-9343-70bf2260f31e"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "serverName": "bc28780a.ferrin.uk"
+      }
+    },
+    "tag": "塞舌尔+V2CROSS.COM"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.242.31.25",
+          "port": 52014,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision-udp443",
+              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "cloudflare.com"
+      }
+    },
+    "tag": "🇩🇪DE_12|1.5MB/s"
+  },
+  {
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "64.204.147.69",
+          "port": 11371,
+          "users": [
+            {
+              "alterId": 0,
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tcpSettings": {
+        "header": {
+          "request": {
+            "path": [
+              "/"
+            ]
+          },
+          "type": "http"
+        }
+      },
+      "tlsSettings": {
+        "allowInsecure": false
+      }
+    },
+    "tag": "🇺🇸 美国 加州"
+  },
+  {
     "protocol": "vmess",
     "settings": {
       "vnext": [
@@ -827,12 +919,49 @@
     "streamSettings": {
       "network": "tcp",
       "security": "tls",
+      "tcpSettings": {
+        "header": {
+          "request": {
+            "path": [
+              "/"
+            ]
+          },
+          "type": "http"
+        }
+      },
       "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
+        "allowInsecure": false
       }
     },
-    "tag": "🇧🇷 机场推荐:dafei.de 巴西 15"
+    "tag": "🇮🇷 伊朗 V2CROSS.COM"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "37.120.188.7",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "64e6830d-b8f2-47bf-9cf2-3145daa7d4ff"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "none",
+      "wsSettings": {
+        "headers": {
+          "Host": "37.120.188.7"
+        },
+        "path": "/"
+      }
+    },
+    "tag": "NodeHub | 🇩🇪DE_66|1.4MB/s"
   },
   {
     "protocol": "vless",
@@ -867,126 +996,7 @@
         "serverName": "swe.srv.hiddenmedia.pw"
       }
     },
-    "tag": "🇸🇪 机场推荐:dafei.de 瑞典 02"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "37.120.188.7",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "64e6830d-b8f2-47bf-9cf2-3145daa7d4ff"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "ws",
-      "security": "none",
-      "wsSettings": {
-        "headers": {
-          "Host": "37.120.188.7"
-        },
-        "path": "/"
-      }
-    },
-    "tag": "🇩🇪 机场推荐:dafei.de 德国 26"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "151.242.31.25",
-          "port": 52014,
-          "users": [
-            {
-              "encryption": "none",
-              "flow": "xtls-rprx-vision",
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "random",
-        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "serverName": "cloudflare.com",
-        "shortIds": [
-          "d4b7e8c1a9f2b3e5"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "cloudflare.com"
-      }
-    },
-    "tag": "🇩🇪 机场推荐:dafei.de 德国 10"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "64.204.147.69",
-          "port": 11371,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
-    },
-    "tag": "🇩🇪 机场推荐:dafei.de 德国 06"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "196.240.7.8",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "bc28780a-98a3-409f-9343-70bf2260f31e"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "serverName": "bc28780a.ferrin.uk"
-      }
-    },
-    "tag": "塞舌尔+V2CROSS.COM"
+    "tag": "NodeHub | 🇸🇪SE_5|586KB/s"
   },
   {
     "protocol": "http",
