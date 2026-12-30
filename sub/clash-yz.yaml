@@ -1,65 +1,4 @@
 proxies:
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F9\U0001F1F7[www.v2nodes.com] vless-TR-1..."
-      port: 443
-      server: 6eceedt.tr2.safetunn.shop
-      servername: 6eceedt.tr2.safetunn.shop
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    - name: "\U0001F1F0\U0001F1FF[www.v2nodes.com] vless-KZ-1..."
-      port: 443
-      server: 2.27.130.64
-      type: vless
-      udp: true
-      uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_120|512KB/s|R002-260618"
-      port: 11371
-      server: 64.204.147.69
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_2558|775KB/s|A004-260618"
-      network: raw
-      port: 52014
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 157.254.25.25
-      servername: cloudflare.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - cipher: aes-256-gcm
-      name: "\U0001F1EC\U0001F1E7GB_125|558KB/s|A001-260618"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 38.114.120.97
-      type: ss
-      udp: true
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1F2\U0001F1FDMX_34|1.1MB/s|S001-260618"
-      port: 1270
-      server: 151.242.20.26
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - name: US_speednode_0290
       port: 443
       server: 162.217.114.50
@@ -1507,30 +1446,10 @@ proxies:
       tls: true
       type: http
       udp: true
-    - client-fingerprint: random
-      flow: xtls-rprx-vision
-      name: 巴西(mibei77.com 米贝节点分享)
-      port: 52014
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 151.244.213.43
-      servername: cloudflare.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
     - name: PROXY
       proxies:
         - DIRECT
-        - "\U0001F1F9\U0001F1F7[www.v2nodes.com] vless-TR-1..."
-        - "\U0001F1F0\U0001F1FF[www.v2nodes.com] vless-KZ-1..."
-        - "\U0001F1E9\U0001F1EADE_120|512KB/s|R002-260618"
-        - "\U0001F1FA\U0001F1F8US_2558|775KB/s|A004-260618"
-        - "\U0001F1EC\U0001F1E7GB_125|558KB/s|A001-260618"
-        - "\U0001F1F2\U0001F1FDMX_34|1.1MB/s|S001-260618"
         - US_speednode_0290
         - US_speednode_0287
         - US_speednode_0269
@@ -1717,7 +1636,6 @@ proxy-groups:
         - DE_speednode_0004
         - DE_speednode_0003
         - CA_speednode_0001
-        - 巴西(mibei77.com 米贝节点分享)
       type: select
 rules:
     - MATCH,PROXY
