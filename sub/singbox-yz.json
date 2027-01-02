@@ -1,16 +1,6 @@
 {
   "outbounds": [
     {
-      "server": "142.44.210.129",
-      "server_port": 443,
-      "tag": "CA_speednode_0001",
-      "tls": {
-        "enabled": true,
-        "insecure": true
-      },
-      "type": "http"
-    },
-    {
       "tag": "direct",
       "type": "direct"
     }
