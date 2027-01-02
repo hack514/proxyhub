@@ -124920,72 +124920,32 @@
     "tag": "❓未知丨yoyapai.com (43)"
   },
   {
-    "protocol": "vless",
+    "protocol": "hysteria2",
     "settings": {
-      "vnext": [
+      "servers": [
         {
-          "address": "151.243.137.69",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "flow": "xtls-rprx-vision",
-              "id": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131"
-            }
-          ]
+          "address": "13.159.19.63",
+          "password": "q2gz76wp7x967wzh",
+          "port": 49307
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI",
-        "serverName": "www.ubuntu.com",
-        "shortIds": [
-          "6e2db02bd362b772"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "www.ubuntu.com"
-      }
-    },
-    "tag": "🇧🇷 机场推荐:dafei.de 巴西 01"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "52.84.150.167",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "65e817bd-d972-489d-865c-1a165dee79df"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
+      "network": "udp",
       "security": "tls",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "sh.zyrpaketsalam.online"
+        "serverName": "3x-iu.huanghaha.ccwu.cc"
       }
     },
-    "tag": "🇸🇪 机场推荐:dafei.de 瑞典 01"
+    "tag": "🇯🇵 机场推荐:dafei.de 日本 01"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "202.50.253.61",
+          "address": "62.93.166.144",
           "port": 52014,
           "users": [
             {
@@ -125000,7 +124960,7 @@
     "streamSettings": {
       "network": "tcp",
       "realitySettings": {
-        "fingerprint": "random",
+        "fingerprint": "chrome",
         "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
         "serverName": "cloudflare.com",
         "shortIds": [
@@ -125013,68 +124973,43 @@
         "serverName": "cloudflare.com"
       }
     },
-    "tag": "🇮🇹 机场推荐:dafei.de 意大利 08"
+    "tag": "🇸🇪 机场推荐:dafei.de 瑞典 02"
   },
   {
-    "protocol": "vmess",
+    "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "202.50.253.78",
-          "port": 11371,
+          "address": "198.202.24.70",
+          "port": 443,
           "users": [
             {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
+              "encryption": "none",
+              "id": "8e45bf00-1479-42fc-93b4-2afea7940557"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
+      "network": "xhttp",
       "security": "tls",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
+        "alpn": [
+          "h2"
+        ],
+        "serverName": "api.sk33t.lol"
       }
     },
-    "tag": "🇮🇹 机场推荐:dafei.de 意大利 07"
+    "tag": "🇸🇪 机场推荐:dafei.de 瑞典 01"
   },
   {
     "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "202.50.253.87",
-          "port": 11371,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
-    },
-    "tag": "🇮🇹 机场推荐:dafei.de 意大利 06"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "185.164.175.80",
+          "address": "185.222.203.17",
           "port": 1270,
           "users": [
             {
@@ -125094,46 +125029,106 @@
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "🇮🇹 机场推荐:dafei.de 意大利 05"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "202.50.253.60",
-          "port": 11371,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
-    },
-    "tag": "🇮🇹 机场推荐:dafei.de 意大利 04"
+    "tag": "🇵🇹 机场推荐:dafei.de 葡萄牙 01"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "179.253.95.160",
+          "address": "179.253.95.154",
           "port": 2053,
           "users": [
             {
               "encryption": "none",
-              "id": "803f82ac-82e6-46e1-9eec-845324aa63c6"
+              "id": "786a8581-f9a3-4511-826f-8de315de4e52"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "serverName": "streamlive.portal-guard.com"
+      }
+    },
+    "tag": "🇵🇱 机场推荐:dafei.de 波兰 04"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "179.253.95.188",
+          "port": 2053,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "932fc3dd-5fb7-439b-8a2f-22280fdcea86"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "serverName": "streamlive.portal-guard.com"
+      }
+    },
+    "tag": "🇵🇱 机场推荐:dafei.de 波兰 03"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "179.253.95.179",
+          "port": 2053,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "d78cfeb8-5286-4d0e-8fa8-96c0bd173a24"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "serverName": "streamlive.portal-guard.com"
+      }
+    },
+    "tag": "🇵🇱 机场推荐:dafei.de 波兰 02"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "179.253.95.172",
+          "port": 2053,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "f1e1ac72-7611-4438-acd3-e33454773620"
             }
           ]
         }
@@ -125147,20 +125142,19 @@
         "serverName": "streamlive.portal-guard.com"
       }
     },
-    "tag": "🇵🇱 机场推荐:dafei.de 波兰 02"
+    "tag": "🇵🇱 机场推荐:dafei.de 波兰 01"
   },
   {
-    "protocol": "vmess",
+    "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "authority-thirty-follow-been.trycloudflare.com",
+          "address": "guessable-turnpikes.cdn-content.com",
           "port": 443,
           "users": [
             {
-              "alterId": 0,
-              "id": "430a785b-5eaf-42a8-83c0-7f08aa42639a",
-              "security": "auto"
+              "encryption": "none",
+              "id": "90e2a611-00c9-48b5-b101-7e0fc7a77438"
             }
           ]
         }
@@ -125171,51 +125165,143 @@
       "security": "tls",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "authority-thirty-follow-been.trycloudflare.com"
+        "serverName": "guessable-turnpikes.cdn-content.com"
       },
       "wsSettings": {
         "headers": {
-          "Host": "authority-thirty-follow-been.trycloudflare.com"
+          "Host": "guessable-turnpikes.cdn-content.com"
         },
-        "path": "/430a785b-5eaf-42a8-83c0-7f08aa42639a-vm"
+        "path": "/ws"
       }
     },
-    "tag": "🇨🇦 机场推荐:dafei.de 加拿大 06"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "188.40.20.154",
-          "port": 443,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "e265efc4-9000-4167-9641-151bf3876f2d",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "none"
-    },
-    "tag": "🇩🇪 机场推荐:dafei.de 德国 14"
+    "tag": "🇺🇸 机场推荐:dafei.de 美国 06"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "178.83.46.80",
-          "port": 8080,
+          "address": "joyfuller-altruists.quick-cdn.net",
+          "port": 443,
           "users": [
             {
               "encryption": "none",
-              "id": "e103ec4c-8ce5-4ba4-b511-cd05008b9249"
+              "id": "90e2a611-00c9-48b5-b101-7e0fc7a77438"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "joyfuller-altruists.quick-cdn.net"
+      },
+      "wsSettings": {
+        "headers": {
+          "Host": "joyfuller-altruists.quick-cdn.net"
+        },
+        "path": "/ws"
+      }
+    },
+    "tag": "🇺🇸 机场推荐:dafei.de 美国 03"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "imaginary-warren.video-streams.org",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "90e2a611-00c9-48b5-b101-7e0fc7a77438"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "imaginary-warren.video-streams.org"
+      },
+      "wsSettings": {
+        "headers": {
+          "Host": "imaginary-warren.video-streams.org"
+        },
+        "path": "/ws"
+      }
+    },
+    "tag": "🇺🇸 机场推荐:dafei.de 美国 01"
+  },
+  {
+    "protocol": "hysteria2",
+    "settings": {
+      "servers": [
+        {
+          "address": "92.242.165.40",
+          "password": "2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5",
+          "port": 8443
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "udp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "speedtestmark.com"
+      }
+    },
+    "tag": "🇫🇮 机场推荐:dafei.de 芬兰 03"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "31.76.30.253",
+          "port": 8010,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "43875cea-4940-4e9c-8362-b3858171968f"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "serverName": "fi2.detectivegame.world"
+      }
+    },
+    "tag": "🇫🇮 机场推荐:dafei.de 芬兰 02"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "swe4.mlbaz.ir",
+          "port": 8880,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "3925387f-a3d3-4509-984e-f7afe3adea59"
             }
           ]
         }
@@ -125229,44 +125315,246 @@
           "request": {
             "headers": {
               "Host": [
-                "newde2.setmedia.ir"
+                "ajax.googleapis.com"
               ]
             },
             "path": [
-              "/digikala"
+              "/"
             ]
           },
           "type": "http"
         }
       }
     },
-    "tag": "🇩🇪 机场推荐:dafei.de 德国 13"
+    "tag": "🇫🇮 机场推荐:dafei.de 芬兰 01"
   },
   {
-    "protocol": "shadowsocks",
+    "protocol": "vless",
     "settings": {
-      "servers": [
+      "vnext": [
         {
-          "address": "3.252.250.91",
-          "method": "2022-blake3-chacha20-poly1305",
-          "password": "baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4%3D",
-          "port": 443
+          "address": "ww.fervian.ir",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "81dfbb87-8a0a-4e72-b071-c0a30f63bc99"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "none"
+    },
+    "tag": "🇩🇪 机场推荐:dafei.de 德国 08"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "167.82.64.23",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "81dfbb87-8a0a-4e72-b071-c0a30f63bc99"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "serverName": "api.starlink.com"
+      }
+    },
+    "tag": "🇩🇪 机场推荐:dafei.de 德国 07"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "45.147.159.56",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "da4b7a34-2382-4d87-a37c-835fb9e4e3db"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "serverName": "mama1a.baklajann.ru"
+      }
+    },
+    "tag": "🇩🇪 机场推荐:dafei.de 德国 06"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "sos.v4.rnpteam.com",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "55952c88-c044-4775-a20b-b50ef86b13f2"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "force2-xn.lorqina.ir"
+      },
+      "wsSettings": {
+        "headers": {
+          "Host": "force2-xn.lorqina.ir"
+        },
+        "path": "/"
+      }
+    },
+    "tag": "🇩🇪 机场推荐:dafei.de 德国 05"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "www.fervian.ir",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "81dfbb87-8a0a-4e72-b071-c0a30f63bc99"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "none"
+    },
+    "tag": "🇩🇪 机场推荐:dafei.de 德国 04"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "167.82.66.22",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "86b7809e-f8ba-4d37-919a-b369e1db7fdb"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "serverName": "cdn.akamai.steamstatic.com"
+      }
+    },
+    "tag": "🇩🇪 机场推荐:dafei.de 德国 03"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "wwww.fervian.ir",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "81dfbb87-8a0a-4e72-b071-c0a30f63bc99"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "xhttp",
+      "security": "none"
+    },
+    "tag": "🇩🇪 机场推荐:dafei.de 德国 02"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "binder.kedrnet-02.ru",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "ddf5c7b1-5730-4f9c-996b-e63fcf0a6276"
+            }
+          ]
         }
       ]
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "none"
+      "realitySettings": {
+        "fingerprint": "chrome",
+        "publicKey": "mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc",
+        "serverName": "binder.kedrnet-02.ru",
+        "shortIds": [
+          "d472c32579e666bd"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "binder.kedrnet-02.ru"
+      }
     },
-    "tag": "🇩🇪 机场推荐:dafei.de 德国 12"
+    "tag": "🇫🇷 机场推荐:dafei.de 法国 04"
   },
   {
     "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "151.242.31.35",
-          "port": 1270,
+          "address": "178.83.209.159",
+          "port": 11371,
           "users": [
             {
               "alterId": 0,
@@ -125285,45 +125573,55 @@
         "serverName": "xmfhlpy.com"
       }
     },
-    "tag": "🇩🇪 机场推荐:dafei.de 德国 03"
+    "tag": "🇨🇭 机场推荐:dafei.de 瑞士 02"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "196.240.6.128",
+          "address": "144.31.172.196",
           "port": 443,
           "users": [
             {
               "encryption": "none",
-              "id": "bc28780a-98a3-409f-9343-70bf2260f31e"
+              "flow": "xtls-rprx-vision",
+              "id": "8f3e293d-4462-46c5-b5f4-c263ca889d93"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "xhttp",
-      "security": "tls",
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "firefox",
+        "publicKey": "tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM",
+        "serverName": "grafana.wetkiss.ru",
+        "shortIds": [
+          "1cc933544e5a3344"
+        ]
+      },
+      "security": "reality",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "bc28780a.ferrin.uk"
+        "serverName": "grafana.wetkiss.ru"
       }
     },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 27"
+    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 08"
   },
   {
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "binambinambinam2027.captain-na.com",
-          "port": 28206,
+          "address": "141.0.187.119",
+          "port": 443,
           "users": [
             {
               "encryption": "none",
-              "id": "5fd8c900-a346-4582-847a-df94dd5ed495"
+              "flow": "xtls-rprx-vision",
+              "id": "491819d4-486e-4f7f-83d5-d3b7e3824186"
             }
           ]
         }
@@ -125333,315 +125631,80 @@
       "network": "tcp",
       "realitySettings": {
         "fingerprint": "chrome",
-        "publicKey": "hcAveolDRjYkLmBcy8Z98JP6j5QkT3hDbE_P_UCQUB4",
-        "serverName": "www.cloudflare.com",
+        "publicKey": "NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA",
+        "serverName": "grafana.wetkiss.ru",
         "shortIds": [
-          "e4dc6b92cfba9bb9"
-        ]
-      },
-      "security": "reality",
-      "tcpSettings": {
-        "header": {
-          "request": {
-            "headers": {
-              "Host": [
-                "www.cloudflare.com"
-              ]
-            },
-            "path": [
-              "/"
-            ]
-          },
-          "type": "http"
-        }
-      },
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "www.cloudflare.com"
-      }
-    },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 24"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "196.240.6.129",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "bc28780a-98a3-409f-9343-70bf2260f31e"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "serverName": "bc28780a.ferrin.uk"
-      }
-    },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 23"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "196.240.4.35",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "bc28780a-98a3-409f-9343-70bf2260f31e"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "serverName": "bc28780a.ferrin.uk"
-      }
-    },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 22"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "api.ferrin.uk",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "bc28780a-98a3-409f-9343-70bf2260f31e"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "serverName": "bc28780a.ferrin.uk"
-      }
-    },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 21"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "196.240.7.9",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "bc28780a-98a3-409f-9343-70bf2260f31e"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "serverName": "bc28780a.ferrin.uk"
-      }
-    },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 20"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "196.240.7.7",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "bc28780a-98a3-409f-9343-70bf2260f31e"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "serverName": "bc28780a.ferrin.uk"
-      }
-    },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 19"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "164.37.224.249",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "realitySettings": {
-        "fingerprint": "qq",
-        "publicKey": "jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0",
-        "serverName": "80cb66x.nl13.h1clayd.click",
-        "shortIds": [
-          "f72d4a2c7cbbacb1"
+          "d27809ab7c93561d"
         ]
       },
       "security": "reality",
       "tlsSettings": {
         "allowInsecure": false,
-        "serverName": "80cb66x.nl13.h1clayd.click"
+        "serverName": "grafana.wetkiss.ru"
+      }
+    },
+    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 07"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "153.76.190.31",
+          "port": 2083,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "d65fb384-5029-4edf-bdc7-0f5960600e3d"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "serverName": "speedtestmark.com"
+      },
+      "wsSettings": {
+        "path": "/vless-ws"
+      }
+    },
+    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 05"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "141.0.187.228",
+          "port": 2083,
+          "users": [
+            {
+              "encryption": "none",
+              "id": "71b9b927-f2bd-4443-bd61-85518410be69"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "ws",
+      "security": "tls",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "speedtestmark.com"
+      },
+      "wsSettings": {
+        "path": "/vless-ws"
       }
     },
     "tag": "🇳🇱 机场推荐:dafei.de 荷兰 04"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "13.141.36.33",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0",
-        "serverName": "80cb66x.nl13.h1clayd.click",
-        "shortIds": [
-          "f72d4a2c7cbbacb1"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "80cb66x.nl13.h1clayd.click"
-      }
-    },
-    "tag": "🇳🇱 机场推荐:dafei.de 荷兰 03"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "109.107.190.45",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "44b8fb29-a671-4662-194b-ff0f50865c83"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc",
-        "serverName": "cloudflarestatus.com",
-        "shortIds": [
-          "f441b1afebbdf5bc"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "cloudflarestatus.com"
-      }
-    },
-    "tag": "🇬🇧 机场推荐:dafei.de 英国 06"
-  },
-  {
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "95.181.173.109",
-          "port": 443,
-          "users": [
-            {
-              "encryption": "none",
-              "id": "9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "xhttp",
-      "realitySettings": {
-        "fingerprint": "chrome",
-        "publicKey": "OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4",
-        "serverName": "cloudflare.com",
-        "shortIds": [
-          "32393ff7e17c071e"
-        ]
-      },
-      "security": "reality",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "cloudflare.com"
-      }
-    },
-    "tag": "🇺🇸 机场推荐:dafei.de 美国 64"
   },
   {
     "protocol": "vless",
@@ -126486,6 +126549,41 @@
       }
     },
     "tag": "US VLESS-14 | free-nodes"
+  },
+  {
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "151.243.137.69",
+          "port": 443,
+          "users": [
+            {
+              "encryption": "none",
+              "flow": "xtls-rprx-vision",
+              "id": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "realitySettings": {
+        "fingerprint": "chrome",
+        "publicKey": "N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI",
+        "serverName": "www.ubuntu.com",
+        "shortIds": [
+          "6e2db02bd362b772"
+        ]
+      },
+      "security": "reality",
+      "tlsSettings": {
+        "allowInsecure": false,
+        "serverName": "www.ubuntu.com"
+      }
+    },
+    "tag": "GB VLESS-01 | free-nodes"
   },
   {
     "protocol": "vless",
@@ -130438,33 +130536,6 @@
     "settings": {
       "vnext": [
         {
-          "address": "185.222.203.17",
-          "port": 1270,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
-    },
-    "tag": "NodeHub | 🇵🇹PT_2|2.5MB/s"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
           "address": "185.176.204.6",
           "port": 11371,
           "users": [
@@ -130837,33 +130908,6 @@
       }
     },
     "tag": "NodeHub | 🇨🇭CH_19|1012KB/s"
-  },
-  {
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "178.83.209.159",
-          "port": 11371,
-          "users": [
-            {
-              "alterId": 0,
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "tls",
-      "tlsSettings": {
-        "allowInsecure": false,
-        "serverName": "xmfhlpy.com"
-      }
-    },
-    "tag": "NodeHub | 🇨🇭CH_18|901KB/s"
   },
   {
     "protocol": "vmess",
